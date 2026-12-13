@@ -4,7 +4,7 @@
 
 How many cycles should a battery test run before reporting a forecast? ActiveBatt-Agent decides separately for each cell and returns prediction intervals for cycle life and capacity retention 50 cycles after stopping.
 
-[Method](#method) · [Results](#main-results) · [Quickstart](#quickstart) · [Data](#data) · [Reproduction](#reproduce-the-study) · [Files](#repository-map) · [Citation](#citation-and-license)
+[Method](#method) · [Results](#main-results) · [Quickstart](#quickstart) · [Data](#data) · [Reproduction](#reproduce-the-study) · [Files](#repository-map)
 
 [![Two cell histories enter a causal TCN and LightGBM. FittedQ stops one cell at cycle 10 and continues the other to 40. Independent grid calibration supplies intervals for both outcomes.](assets/framework.png)](assets/framework.png)
 
@@ -145,10 +145,3 @@ The export checks used archived inputs. The voltage limits in Figure 2d and Tabl
 | [verify_quickstart.py](verify_quickstart.py) · [tests](tests/) | Synthetic example and cache-dependent regression checks |
 | [assets/framework.png](assets/framework.png) | Original graphical abstract |
 
-## Citation and license
-
-Shuhao Chen, Feng Han, Yiwen Huang, Hao Zheng and Chengyi Tu. *ActiveBatt-Agent: Adaptive Sequential Stopping with Simultaneous Grid Conformal Prediction for Multi-Chemistry Battery Prognostics*. Manuscript.
-
-Please cite the [BatteryLife study](https://doi.org/10.1145/3711896.3737372), the source studies identified in the cell manifest and the dataset version you used. Follow the [upstream citation instructions](https://github.com/Ruifeng-Tan/BatteryLife) for BatteryArchive, BatteryML and individual datasets. Record the exact repository commit with your analysis.
-
-The code is released under the [MIT License](LICENSE). External datasets and optional model weights retain their respective upstream terms.
