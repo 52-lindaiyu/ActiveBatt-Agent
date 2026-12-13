@@ -1,0 +1,962 @@
+cell_id,dataset,cohort,chemistry,form_factor,source_citation,nominal_capacity_ah,v_min_spec_v,v_max_spec_v,eol_threshold_pct,eol_cycle,n_recorded_cycles,eol_within_recorded,short_life_le100,median_cyc_dur_hr,temp_valid_rate_prefix,protocol_group
+MATR_b1c0,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,1858,1849,False,False,0.9063,1.0,MATR::695a1808
+MATR_b1c1,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,2154,2158,True,False,0.9063,1.0,MATR::695a1808
+MATR_b1c11,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,786,786,True,False,0.8767,1.0,MATR::3be2d78e
+MATR_b1c14,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,877,878,True,False,0.8619,1.0,MATR::fe7dbe23
+MATR_b1c15,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,719,717,False,False,0.8619,1.0,MATR::fe7dbe23
+MATR_b1c16,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,860,860,True,False,0.8502,1.0,MATR::589c9688
+MATR_b1c17,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,858,855,False,False,0.8508,1.0,MATR::589c9688
+MATR_b1c18,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,687,688,True,False,0.9254,1.0,MATR::0e9450b8
+MATR_b1c19,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,786,786,True,False,0.8472,1.0,MATR::0e9450b8
+MATR_b1c2,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,2237,2235,False,False,0.9063,1.0,MATR::695a1808
+MATR_b1c20,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,533,532,False,False,0.8323,1.0,MATR::78866c48
+MATR_b1c21,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,557,557,True,False,0.8323,1.0,MATR::78866c48
+MATR_b1c23,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,1012,1012,True,False,0.873,1.0,MATR::dab20eba
+MATR_b1c24,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,1015,1015,True,False,0.8813,1.0,MATR::70ae46a5
+MATR_b1c25,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,852,852,True,False,0.8841,1.0,MATR::70ae46a5
+MATR_b1c26,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,868,868,True,False,0.8619,1.0,MATR::27a55590
+MATR_b1c27,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,841,840,False,False,0.8619,1.0,MATR::27a55590
+MATR_b1c28,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,858,858,True,False,0.8674,1.0,MATR::b975351d
+MATR_b1c29,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,915,915,True,False,0.8653,1.0,MATR::b975351d
+MATR_b1c3,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,1431,1432,True,False,0.884,1.0,MATR::0abed41d
+MATR_b1c30,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,707,707,True,False,0.8508,1.0,MATR::25160d57
+MATR_b1c31,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,875,874,False,False,0.8468,1.0,MATR::25160d57
+MATR_b1c32,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,729,729,True,False,0.8508,1.0,MATR::6fba50c7
+MATR_b1c33,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,754,755,True,False,0.8508,1.0,MATR::6fba50c7
+MATR_b1c34,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,742,740,False,False,0.8628,1.0,MATR::12a14401
+MATR_b1c35,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,701,701,True,False,0.8658,1.0,MATR::12a14401
+MATR_b1c36,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,704,702,False,False,0.8746,1.0,MATR::72e4ba93
+MATR_b1c37,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,648,646,False,False,0.8746,1.0,MATR::72e4ba93
+MATR_b1c38,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,614,615,True,False,0.8524,1.0,MATR::ce92e156
+MATR_b1c39,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,622,623,True,False,0.8523,1.0,MATR::ce92e156
+MATR_b1c4,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,1705,1707,True,False,0.8833,1.0,MATR::0abed41d
+MATR_b1c40,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,964,964,True,False,0.8834,1.0,MATR::e73c3f9f
+MATR_b1c41,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,1049,1049,True,False,0.8828,1.0,MATR::e73c3f9f
+MATR_b1c42,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,700,700,True,False,0.8681,1.0,MATR::175994d7
+MATR_b1c43,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,649,649,True,False,0.8681,1.0,MATR::175994d7
+MATR_b1c44,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,614,614,True,False,0.8528,1.0,MATR::66400c19
+MATR_b1c45,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,597,597,True,False,0.8495,1.0,MATR::66400c19
+MATR_b1c5,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,1071,1072,True,False,0.8658,1.0,MATR::edb05df4
+MATR_b1c6,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,633,634,True,False,0.8507,1.0,MATR::f2abe0fe
+MATR_b1c7,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,869,868,False,False,0.8507,1.0,MATR::f2abe0fe
+MATR_b1c9,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,1052,1052,True,False,0.8694,1.0,MATR::8d150cf7
+MATR_b2c0,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,299,325,True,False,1.0029,1.0,MATR::16a6832f
+MATR_b2c1,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,147,169,True,False,0.9913,1.0,MATR::4fdbae3e
+MATR_b2c10,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,560,595,True,False,0.993,1.0,MATR::af31cadb
+MATR_b2c11,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,476,504,True,False,0.9938,1.0,MATR::7ba6d4fd
+MATR_b2c12,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,456,489,True,False,0.9919,1.0,MATR::70a60e0c
+MATR_b2c13,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,482,519,True,False,1.0024,1.0,MATR::79117230
+MATR_b2c14,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,484,508,True,False,1.0005,1.0,MATR::fccc86d0
+MATR_b2c17,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,493,524,True,False,1.0006,1.0,MATR::fbc11a08
+MATR_b2c18,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,486,522,True,False,1.0013,1.0,MATR::f2212416
+MATR_b2c19,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,460,488,True,False,1.0031,1.0,MATR::8d5ea5a6
+MATR_b2c2,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,437,463,True,False,0.9993,1.0,MATR::c302e02b
+MATR_b2c20,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,501,530,True,False,0.9972,1.0,MATR::e1df485a
+MATR_b2c21,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,488,519,True,False,0.9977,1.0,MATR::4cd42857
+MATR_b2c22,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,512,539,True,False,1.0008,1.0,MATR::54b241ac
+MATR_b2c23,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,526,561,True,False,1.0015,1.0,MATR::760a99e6
+MATR_b2c24,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,494,523,True,False,1.0004,1.0,MATR::f2abe0fe
+MATR_b2c25,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,460,486,True,False,1.0004,1.0,MATR::f2abe0fe
+MATR_b2c26,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,470,497,True,False,1.0004,1.0,MATR::f2abe0fe
+MATR_b2c27,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,467,494,True,False,1.0005,1.0,MATR::3f88a7a3
+MATR_b2c28,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,508,540,True,False,0.9928,1.0,MATR::d5347998
+MATR_b2c29,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,497,521,True,False,1.0005,1.0,MATR::f05ec8ec
+MATR_b2c3,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,334,360,True,False,1.0001,1.0,MATR::3fa7d91f
+MATR_b2c30,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,480,506,True,False,1.0005,1.0,MATR::98d77e0a
+MATR_b2c31,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,491,518,True,False,0.9905,1.0,MATR::46d8c8b4
+MATR_b2c32,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,518,543,True,False,0.993,1.0,MATR::af12715c
+MATR_b2c33,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,519,545,True,False,1.0005,1.0,MATR::13a9012a
+MATR_b2c34,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,498,525,True,False,0.9883,1.0,MATR::62feea60
+MATR_b2c35,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,462,485,True,False,1.0005,1.0,MATR::8e2cf9c0
+MATR_b2c36,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,534,559,True,False,1.0005,1.0,MATR::613d02eb
+MATR_b2c37,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,477,501,True,False,1.0005,1.0,MATR::f392e123
+MATR_b2c38,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,464,486,True,False,0.9986,1.0,MATR::9b0290cc
+MATR_b2c39,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,458,479,True,False,0.9997,1.0,MATR::efee8adb
+MATR_b2c4,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,443,470,True,False,1.0005,1.0,MATR::258e1d43
+MATR_b2c40,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,498,529,True,False,1.0005,1.0,MATR::fddaf921
+MATR_b2c41,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,428,451,True,False,0.9918,1.0,MATR::5f88af58
+MATR_b2c42,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,465,491,True,False,1.0005,1.0,MATR::118bb9d6
+MATR_b2c43,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,461,486,True,False,1.0005,1.0,MATR::cd3580ac
+MATR_b2c44,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,455,477,True,False,1.0005,1.0,MATR::14858ee8
+MATR_b2c45,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,486,513,True,False,0.9973,1.0,MATR::189405ac
+MATR_b2c46,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,428,448,True,False,1.0005,1.0,MATR::4983a49a
+MATR_b2c47,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,712,744,True,False,0.9746,1.0,MATR::6fba50c7
+MATR_b2c5,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,479,506,True,False,1.0005,1.0,MATR::ccf142ba
+MATR_b2c6,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,510,544,True,False,0.9874,1.0,MATR::41210a9c
+MATR_b3c0,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,1007,1007,True,False,0.7643,1.0,MATR::6a48abc1
+MATR_b3c1,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,1061,1061,True,False,0.7517,1.0,MATR::bb2bbd19
+MATR_b3c10,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,1076,1076,True,False,0.792,1.0,MATR::f2abe0fe
+MATR_b3c11,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,815,815,True,False,0.794,1.0,MATR::604a1a58
+MATR_b3c12,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,930,930,True,False,0.7925,1.0,MATR::9e14b587
+MATR_b3c13,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,814,814,True,False,0.789,1.0,MATR::604a1a58
+MATR_b3c14,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,856,856,True,False,0.8051,1.0,MATR::9e14b587
+MATR_b3c15,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,874,874,True,False,0.7911,1.0,MATR::d3baa792
+MATR_b3c16,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,1635,1636,True,False,0.7561,1.0,MATR::f2abe0fe
+MATR_b3c17,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,1313,1313,True,False,0.7371,1.0,MATR::bb2bbd19
+MATR_b3c18,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,1143,1144,True,False,0.7546,1.0,MATR::604a1a58
+MATR_b3c19,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,1152,1153,True,False,0.7604,1.0,MATR::9e14b587
+MATR_b3c20,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,811,811,True,False,0.7835,1.0,MATR::6a48abc1
+MATR_b3c21,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,770,770,True,False,0.7323,1.0,MATR::95639018
+MATR_b3c22,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,1000,1000,True,False,0.7373,1.0,MATR::8237f9f7
+MATR_b3c24,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,823,823,True,False,0.7562,1.0,MATR::6a48abc1
+MATR_b3c25,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,988,987,False,False,0.776,1.0,MATR::bb2bbd19
+MATR_b3c26,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,1025,1026,True,False,0.7849,1.0,MATR::604a1a58
+MATR_b3c27,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,847,848,True,False,0.7702,1.0,MATR::9e14b587
+MATR_b3c28,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,539,539,True,False,0.7568,1.0,MATR::95639018
+MATR_b3c29,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,855,856,True,False,0.7957,1.0,MATR::d3baa792
+MATR_b3c3,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,1113,1113,True,False,0.7432,1.0,MATR::9e14b587
+MATR_b3c30,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,933,933,True,False,0.7793,1.0,MATR::bb2bbd19
+MATR_b3c31,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,729,729,True,False,0.7898,1.0,MATR::8237f9f7
+MATR_b3c33,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,1282,1282,True,False,0.7315,1.0,MATR::6a48abc1
+MATR_b3c34,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,1156,1156,True,False,0.7365,1.0,MATR::bb2bbd19
+MATR_b3c35,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,1091,1091,True,False,0.7406,1.0,MATR::604a1a58
+MATR_b3c36,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,921,921,True,False,0.7365,1.0,MATR::9e14b587
+MATR_b3c38,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,1932,1933,True,False,0.7417,1.0,MATR::6a48abc1
+MATR_b3c39,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,1154,1154,True,False,0.7097,1.0,MATR::bb2bbd19
+MATR_b3c4,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,1045,1046,True,False,0.776,1.0,MATR::604a1a58
+MATR_b3c40,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,794,794,True,False,0.7827,1.0,MATR::604a1a58
+MATR_b3c41,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,784,784,True,False,0.7504,1.0,MATR::9e14b587
+MATR_b3c44,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,938,938,True,False,0.7844,1.0,MATR::bb2bbd19
+MATR_b3c45,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,1799,1799,True,False,0.7848,1.0,MATR::f2abe0fe
+MATR_b3c5,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,826,826,True,False,0.7485,1.0,MATR::9e14b587
+MATR_b3c6,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,665,665,True,False,0.7397,1.0,MATR::95639018
+MATR_b3c7,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,1834,1834,True,False,0.8038,1.0,MATR::f2abe0fe
+MATR_b3c8,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,826,826,True,False,0.7875,1.0,MATR::6a48abc1
+MATR_b3c9,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,1036,1037,True,False,0.7947,1.0,MATR::bb2bbd19
+MATR_b4c0,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,856,982,True,False,0.7329,1.0,MATR::e5976f95
+MATR_b4c1,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,760,861,True,False,0.7259,1.0,MATR::b2ad3476
+MATR_b4c10,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,872,1082,True,False,0.7816,1.0,MATR::e5976f95
+MATR_b4c11,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,863,930,True,False,0.7764,1.0,MATR::e5976f95
+MATR_b4c12,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,818,898,True,False,0.7816,1.0,MATR::506d91c6
+MATR_b4c13,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,771,869,True,False,0.8017,1.0,MATR::506d91c6
+MATR_b4c14,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,607,767,True,False,0.7982,1.0,MATR::4a0649e6
+MATR_b4c15,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,675,871,True,False,0.7909,1.0,MATR::4a0649e6
+MATR_b4c16,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,909,983,True,False,0.7592,1.0,MATR::35bc2e37
+MATR_b4c17,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,827,930,True,False,0.7178,1.0,MATR::35bc2e37
+MATR_b4c18,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,906,1057,True,False,0.7018,1.0,MATR::b2ad3476
+MATR_b4c19,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,991,1111,True,False,0.7075,1.0,MATR::35bc2e37
+MATR_b4c2,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,742,784,True,False,0.7168,1.0,MATR::b2ad3476
+MATR_b4c20,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,747,804,True,False,0.701,1.0,MATR::b2ad3476
+MATR_b4c21,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,773,903,True,False,0.7649,1.0,MATR::e5976f95
+MATR_b4c22,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,671,745,True,False,0.7264,1.0,MATR::c8585da1
+MATR_b4c23,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,1038,1094,True,False,0.714,1.0,MATR::506d91c6
+MATR_b4c24,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,988,1115,True,False,0.7072,1.0,MATR::da260830
+MATR_b4c25,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,453,567,True,False,0.7689,1.0,MATR::12aea702
+MATR_b4c26,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,476,579,True,False,0.7226,1.0,MATR::12aea702
+MATR_b4c27,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,500,563,True,False,0.7625,1.0,MATR::c8585da1
+MATR_b4c28,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,828,882,True,False,0.7945,1.0,MATR::506d91c6
+MATR_b4c29,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,887,956,True,False,0.764,1.0,MATR::a9ea2786
+MATR_b4c3,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,777,911,True,False,0.7211,1.0,MATR::4a0649e6
+MATR_b4c30,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,615,719,True,False,0.7593,1.0,MATR::b2ad3476
+MATR_b4c31,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,559,832,True,False,0.7637,1.0,MATR::c8585da1
+MATR_b4c32,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,754,839,True,False,0.7722,1.0,MATR::35bc2e37
+MATR_b4c33,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,505,530,True,False,0.8068,1.0,MATR::12aea702
+MATR_b4c34,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,891,997,True,False,0.7304,1.0,MATR::a9ea2786
+MATR_b4c35,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,1081,1131,True,False,0.7178,1.0,MATR::e5976f95
+MATR_b4c36,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,599,713,True,False,0.74,1.0,MATR::12aea702
+MATR_b4c37,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,863,1005,True,False,0.7209,1.0,MATR::35bc2e37
+MATR_b4c38,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,1055,1230,True,False,0.7488,1.0,MATR::a9ea2786
+MATR_b4c39,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,738,761,True,False,0.7073,1.0,MATR::4a0649e6
+MATR_b4c4,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,656,912,True,False,0.7052,1.0,MATR::c8585da1
+MATR_b4c40,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,871,1122,True,False,0.7376,1.0,MATR::da260830
+MATR_b4c41,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,836,997,True,False,0.7631,1.0,MATR::a9ea2786
+MATR_b4c42,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,774,915,True,False,0.7629,1.0,MATR::a9ea2786
+MATR_b4c43,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,750,951,True,False,0.7439,1.0,MATR::da260830
+MATR_b4c44,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,942,1077,True,False,0.7241,1.0,MATR::506d91c6
+MATR_b4c5,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,913,1067,True,False,0.7012,1.0,MATR::da260830
+MATR_b4c6,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,706,777,True,False,0.7089,1.0,MATR::4a0649e6
+MATR_b4c7,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,529,562,True,False,0.7451,1.0,MATR::c8585da1
+MATR_b4c8,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,677,718,True,False,0.7645,1.0,MATR::da260830
+MATR_b4c9,MATR,Internal,LFP / Graphite,Cylindrical 18650,Severson et al. (2019),1.1,2.0,3.5,80,442,529,True,False,0.7928,1.0,MATR::12aea702
+Stanford_Nova_Regular_100,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,470,919,True,False,2.6847,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_101,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,533,859,True,False,2.6705,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_102,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,534,1032,True,False,2.6525,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_103,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,470,819,True,False,2.6837,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_104,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,589,1012,True,False,2.6397,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_105,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,514,773,True,False,2.7012,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_106,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,817,1043,True,False,2.6329,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_107,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,837,1039,True,False,2.6705,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_108,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,804,1040,True,False,2.6161,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_109,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,618,1171,True,False,2.6446,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_110,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,636,1023,True,False,2.6069,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_112,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,525,819,True,False,2.6276,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_113,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,540,930,True,False,2.6383,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_114,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,564,1031,True,False,2.6555,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_115,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,488,838,True,False,2.6776,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_116,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,463,1043,True,False,2.6371,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_117,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,576,934,True,False,2.6591,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_118,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,564,881,True,False,2.6353,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_119,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,634,835,True,False,2.6612,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_120,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,700,861,True,False,2.6661,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_121,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,540,836,True,False,2.6483,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_122,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,643,820,True,False,2.6832,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_123,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,533,854,True,False,2.6364,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_124,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,641,924,True,False,2.6431,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_125,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,593,985,True,False,2.6293,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_126,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,628,1159,True,False,2.6627,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_127,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,858,1020,True,False,2.624,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_128,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,780,1050,True,False,2.6778,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_129,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,798,1050,True,False,2.6253,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_130,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,809,938,True,False,2.6548,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_131,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,682,873,True,False,2.6211,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_134,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,757,966,True,False,2.6615,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_135,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,542,830,True,False,2.6758,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_136,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,660,980,True,False,2.6233,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_137,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,678,1024,True,False,2.6423,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_138,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,701,928,True,False,2.6673,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_139,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,636,1161,True,False,2.658,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_140,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,608,924,True,False,2.64,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_141,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,610,849,True,False,2.6375,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_142,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,907,1019,True,False,2.6306,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_143,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,1046,1300,True,False,2.6244,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_144,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,841,935,True,False,2.6234,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_145,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,664,921,True,False,2.6613,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_146,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,635,920,True,False,2.6389,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_147,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,595,897,True,False,2.6358,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_148,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,567,1019,True,False,2.6381,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_149,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,537,1083,True,False,2.6193,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_150,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,469,856,True,False,2.6248,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_151,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,731,923,True,False,2.6543,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_152,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,615,1001,True,False,2.555,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_154,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,713,956,True,False,2.6566,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_155,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,728,934,True,False,2.6653,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_156,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,583,1006,True,False,2.6418,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_157,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,849,1068,True,False,2.6254,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_158,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,792,927,True,False,2.646,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_159,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,702,968,True,False,2.6327,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_160,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,682,1012,True,False,2.6554,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_161,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,554,921,True,False,2.6202,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_162,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,578,878,True,False,2.6146,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_163,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,974,1141,True,False,2.6211,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_165,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,1011,1246,True,False,2.6084,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_166,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,673,927,True,False,2.6536,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_167,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,687,993,True,False,2.6235,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_168,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,638,959,True,False,2.6538,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_169,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,651,921,True,False,2.6823,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_170,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,715,1020,True,False,2.6271,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_171,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,677,928,True,False,2.6456,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_172,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,578,944,True,False,2.659,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_173,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,694,997,True,False,2.6633,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_174,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,627,964,True,False,2.6194,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_175,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,558,925,True,False,2.6196,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_176,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,598,956,True,False,2.6197,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_177,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,543,919,True,False,2.6696,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_178,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,714,939,True,False,2.6478,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_179,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,618,925,True,False,2.6345,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_180,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,654,862,True,False,2.6524,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_181,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,649,846,True,False,2.6376,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_182,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,684,933,True,False,2.6346,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_183,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,573,1019,True,False,2.6399,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_184,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,763,830,True,False,2.626,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_185,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,638,940,True,False,2.6497,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_186,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,694,939,True,False,2.652,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_187,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,572,826,True,False,2.6597,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_188,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,647,825,True,False,2.6457,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_189,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,670,943,True,False,2.6203,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_190,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,652,953,True,False,2.6591,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_191,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,665,1042,True,False,2.6538,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_192,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,621,934,True,False,2.6106,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_193,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,612,847,True,False,2.6407,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_194,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,621,971,True,False,2.6666,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_195,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,603,1019,True,False,2.6335,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_196,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,647,932,True,False,2.6243,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_198,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,556,848,True,False,2.6197,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_199,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,606,1006,True,False,2.6305,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_200,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,572,1027,True,False,2.6132,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_201,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,669,919,True,False,2.6424,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_202,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,613,1016,True,False,2.6379,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_203,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,642,831,True,False,2.6716,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_204,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,587,835,True,False,2.629,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_205,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,714,833,True,False,2.6914,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_206,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,718,1050,True,False,2.6509,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_207,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,682,1105,True,False,2.6289,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_208,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,629,776,True,False,2.6452,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_209,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,618,899,True,False,2.6601,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_210,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,631,794,True,False,2.6031,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_211,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,722,981,True,False,2.6504,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_212,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,672,804,True,False,2.6192,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_213,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,613,1020,True,False,2.6288,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_214,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,885,925,True,False,2.617,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_215,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,749,1099,True,False,2.6126,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_216,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,805,922,True,False,2.5924,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_217,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,640,1044,True,False,2.6331,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_219,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,597,838,True,False,2.6322,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_220,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,736,1019,True,False,2.6549,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_221,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,596,848,True,False,2.6379,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_222,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,646,824,True,False,2.6493,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_223,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,886,1037,True,False,2.6574,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_224,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,1004,1420,True,False,2.6406,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_225,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,859,1042,True,False,2.6136,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_226,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,824,1128,True,False,2.6449,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_227,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,909,1133,True,False,2.6437,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_228,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,917,1124,True,False,2.6258,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_229,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,834,936,True,False,2.637,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_230,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,881,1219,True,False,2.6219,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_269,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,890,1219,True,False,2.6348,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_270,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,1252,1503,True,False,2.7728,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_271,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,946,1095,True,False,2.6712,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_272,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,999,1551,True,False,2.6562,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_273,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,841,1278,True,False,2.6668,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_274,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,819,1319,True,False,2.6617,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_275,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,768,1319,True,False,2.6461,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_276,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,950,1114,True,False,2.632,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_277,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,941,1129,True,False,2.659,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_278,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,942,1116,True,False,2.6454,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_279,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,1087,1285,True,False,2.6562,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_280,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,1177,1526,True,False,2.6579,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_281,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,1133,1532,True,False,2.6843,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_282,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,1053,1392,True,False,2.6384,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_283,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,1039,1408,True,False,2.6496,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_284,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,1142,1567,True,False,2.6896,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_285,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,992,1253,True,False,2.7139,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_286,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,1010,1354,True,False,2.6438,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_287,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,1072,1345,True,False,2.672,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_288,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,891,1078,True,False,2.616,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_289,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,799,1119,True,False,2.6146,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_290,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,853,1197,True,False,2.6189,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_291,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,1006,1200,True,False,2.5936,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_292,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,1293,1624,True,False,2.5884,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_293,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,1097,1261,True,False,2.5893,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_294,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,872,1116,True,False,2.6127,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_295,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,744,1060,True,False,2.6271,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_296,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,889,1034,True,False,2.5964,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_297,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,704,1346,True,False,2.6198,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_299,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,730,1114,True,False,2.6146,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_300,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,819,1094,True,False,2.6121,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_301,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,962,1174,True,False,2.5962,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_302,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,995,1166,True,False,2.606,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_303,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,1187,1413,True,False,2.5767,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_304,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,1019,1225,True,False,2.607,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_305,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,888,1092,True,False,2.6082,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_306,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,1006,1145,True,False,2.5935,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_307,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,944,1147,True,False,2.5458,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_308,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,866,1096,True,False,2.5862,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_309,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,758,1076,True,False,2.615,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_310,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,859,1147,True,False,2.6002,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_311,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,886,1173,True,False,2.636,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_312,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,761,969,True,False,2.6414,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_313,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,673,1110,True,False,2.6202,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_314,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,614,1243,True,False,2.6651,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_315,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,950,1065,True,False,2.5892,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_316,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,905,1048,True,False,2.6551,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_317,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,802,1119,True,False,2.5674,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_318,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,589,1271,True,False,2.6729,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_319,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,680,1454,True,False,2.6155,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_320,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,514,1532,True,False,2.6077,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_321,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,834,1220,True,False,2.6589,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_322,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,872,1514,True,False,2.6267,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_323,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,865,1048,True,False,2.6097,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_324,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,551,736,True,False,2.6616,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_325,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,610,862,True,False,2.6618,0.0,Stanford_2::common_protocol
+Stanford_Nova_Regular_326,Stanford_2,Internal,NMC532 / Graphite,Pouch,Cui et al. (2024),0.24,3.0,4.4,80,523,744,True,False,2.6452,0.0,Stanford_2::common_protocol
+Tongji1_CY25-025_1--1,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,300,487,True,False,5.7597,0.0,Tongji::Tongji1_CY25-025_1
+Tongji1_CY25-025_1--2,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,274,234,False,False,5.7622,0.0,Tongji::Tongji1_CY25-025_1
+Tongji1_CY25-025_1--3,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,213,300,True,False,5.6411,0.0,Tongji::Tongji1_CY25-025_1
+Tongji1_CY25-025_1--4,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,229,331,True,False,5.6514,0.0,Tongji::Tongji1_CY25-025_1
+Tongji1_CY25-025_1--5,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,216,338,True,False,5.6437,0.0,Tongji::Tongji1_CY25-025_1
+Tongji1_CY25-025_1--6,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,197,245,True,False,5.4757,0.0,Tongji::Tongji1_CY25-025_1
+Tongji1_CY25-025_1--7,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,201,251,True,False,5.5453,0.0,Tongji::Tongji1_CY25-025_1
+Tongji1_CY25-05_1--1,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,120,145,True,False,4.2516,0.0,Tongji::Tongji1_CY25-05_1
+Tongji1_CY25-05_1--10,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,174,207,True,False,4.2786,0.0,Tongji::Tongji1_CY25-05_1
+Tongji1_CY25-05_1--11,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,130,157,True,False,4.2019,0.0,Tongji::Tongji1_CY25-05_1
+Tongji1_CY25-05_1--12,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,127,155,True,False,4.2186,0.0,Tongji::Tongji1_CY25-05_1
+Tongji1_CY25-05_1--13,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,139,193,True,False,4.2353,0.0,Tongji::Tongji1_CY25-05_1
+Tongji1_CY25-05_1--14,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,161,192,True,False,4.2465,0.0,Tongji::Tongji1_CY25-05_1
+Tongji1_CY25-05_1--15,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,166,191,True,False,4.2818,0.0,Tongji::Tongji1_CY25-05_1
+Tongji1_CY25-05_1--16,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,124,161,True,False,4.2275,0.0,Tongji::Tongji1_CY25-05_1
+Tongji1_CY25-05_1--17,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,149,192,True,False,4.2488,0.0,Tongji::Tongji1_CY25-05_1
+Tongji1_CY25-05_1--18,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,150,188,True,False,4.2292,0.0,Tongji::Tongji1_CY25-05_1
+Tongji1_CY25-05_1--19,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,127,153,True,False,4.2522,0.0,Tongji::Tongji1_CY25-05_1
+Tongji1_CY25-05_1--2,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,138,178,True,False,4.2373,0.0,Tongji::Tongji1_CY25-05_1
+Tongji1_CY25-05_1--3,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,169,192,True,False,4.2512,0.0,Tongji::Tongji1_CY25-05_1
+Tongji1_CY25-05_1--4,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,160,193,True,False,4.2321,0.0,Tongji::Tongji1_CY25-05_1
+Tongji1_CY25-05_1--5,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,150,193,True,False,4.2369,0.0,Tongji::Tongji1_CY25-05_1
+Tongji1_CY25-05_1--6,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,155,182,True,False,4.2175,0.0,Tongji::Tongji1_CY25-05_1
+Tongji1_CY25-05_1--7,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,143,172,True,False,4.2497,0.0,Tongji::Tongji1_CY25-05_1
+Tongji1_CY25-1_1--1,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,27,34,True,True,3.6374,0.0,Tongji::Tongji1_CY25-1_1
+Tongji1_CY25-1_1--2,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,24,35,True,True,3.6268,0.0,Tongji::Tongji1_CY25-1_1
+Tongji1_CY25-1_1--3,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,24,27,True,True,3.5704,0.0,Tongji::Tongji1_CY25-1_1
+Tongji1_CY25-1_1--4,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,26,29,True,True,3.6553,0.0,Tongji::Tongji1_CY25-1_1
+Tongji1_CY25-1_1--5,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,21,31,True,True,3.5976,0.0,Tongji::Tongji1_CY25-1_1
+Tongji1_CY25-1_1--6,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,20,27,True,True,3.5055,0.0,Tongji::Tongji1_CY25-1_1
+Tongji1_CY25-1_1--7,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,20,33,True,True,3.5692,0.0,Tongji::Tongji1_CY25-1_1
+Tongji1_CY25-1_1--8,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,18,28,True,True,3.5787,0.0,Tongji::Tongji1_CY25-1_1
+Tongji1_CY25-1_1--9,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,27,32,True,True,3.5726,0.0,Tongji::Tongji1_CY25-1_1
+Tongji1_CY35-05_1--1,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,404,548,True,False,4.0877,0.0,Tongji::Tongji1_CY35-05_1
+Tongji1_CY35-05_1--2,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,369,531,True,False,4.0896,0.0,Tongji::Tongji1_CY35-05_1
+Tongji1_CY45-05_1--1,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,432,711,True,False,4.0143,0.0,Tongji::Tongji1_CY45-05_1
+Tongji1_CY45-05_1--10,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,322,399,True,False,3.9904,0.0,Tongji::Tongji1_CY45-05_1
+Tongji1_CY45-05_1--11,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,296,648,True,False,4.0068,0.0,Tongji::Tongji1_CY45-05_1
+Tongji1_CY45-05_1--12,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,472,799,True,False,4.0201,0.0,Tongji::Tongji1_CY45-05_1
+Tongji1_CY45-05_1--13,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,415,711,True,False,4.0143,0.0,Tongji::Tongji1_CY45-05_1
+Tongji1_CY45-05_1--14,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,433,727,True,False,4.0164,0.0,Tongji::Tongji1_CY45-05_1
+Tongji1_CY45-05_1--15,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,210,495,True,False,4.013,0.0,Tongji::Tongji1_CY45-05_1
+Tongji1_CY45-05_1--16,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,219,596,True,False,4.0006,0.0,Tongji::Tongji1_CY45-05_1
+Tongji1_CY45-05_1--17,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,183,528,True,False,3.9793,0.0,Tongji::Tongji1_CY45-05_1
+Tongji1_CY45-05_1--18,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,322,596,True,False,4.0235,0.0,Tongji::Tongji1_CY45-05_1
+Tongji1_CY45-05_1--19,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,202,685,True,False,4.0153,0.0,Tongji::Tongji1_CY45-05_1
+Tongji1_CY45-05_1--2,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,389,699,True,False,4.0102,0.0,Tongji::Tongji1_CY45-05_1
+Tongji1_CY45-05_1--20,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,409,728,True,False,4.0101,0.0,Tongji::Tongji1_CY45-05_1
+Tongji1_CY45-05_1--21,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,276,637,True,False,4.0172,0.0,Tongji::Tongji1_CY45-05_1
+Tongji1_CY45-05_1--22,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,223,577,True,False,3.9949,0.0,Tongji::Tongji1_CY45-05_1
+Tongji1_CY45-05_1--23,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,451,690,True,False,4.0306,0.0,Tongji::Tongji1_CY45-05_1
+Tongji1_CY45-05_1--24,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,330,721,True,False,4.0159,0.0,Tongji::Tongji1_CY45-05_1
+Tongji1_CY45-05_1--25,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,440,738,True,False,4.008,0.0,Tongji::Tongji1_CY45-05_1
+Tongji1_CY45-05_1--26,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,355,709,True,False,4.0183,0.0,Tongji::Tongji1_CY45-05_1
+Tongji1_CY45-05_1--27,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,299,649,True,False,4.0109,0.0,Tongji::Tongji1_CY45-05_1
+Tongji1_CY45-05_1--28,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,434,716,True,False,4.0167,0.0,Tongji::Tongji1_CY45-05_1
+Tongji1_CY45-05_1--5,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,219,199,False,False,3.9995,0.0,Tongji::Tongji1_CY45-05_1
+Tongji1_CY45-05_1--6,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,255,199,False,False,3.9981,0.0,Tongji::Tongji1_CY45-05_1
+Tongji1_CY45-05_1--7,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,433,399,False,False,4.0,0.0,Tongji::Tongji1_CY45-05_1
+Tongji1_CY45-05_1--8,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,207,399,True,False,3.9917,0.0,Tongji::Tongji1_CY45-05_1
+Tongji1_CY45-05_1--9,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.65,4.2,80,436,399,False,False,4.0166,0.0,Tongji::Tongji1_CY45-05_1
+Tongji2_CY25-05_1--10,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.5,4.2,80,251,199,False,False,4.1547,0.0,Tongji::Tongji2_CY25-05_1
+Tongji2_CY25-05_1--12,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.5,4.2,80,196,199,True,False,4.1779,0.0,Tongji::Tongji2_CY25-05_1
+Tongji2_CY25-05_1--13,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.5,4.2,80,321,399,True,False,4.1449,0.0,Tongji::Tongji2_CY25-05_1
+Tongji2_CY25-05_1--15,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.5,4.2,80,228,300,True,False,4.1692,0.0,Tongji::Tongji2_CY25-05_1
+Tongji2_CY25-05_1--16,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.5,4.2,80,247,336,True,False,4.17,0.0,Tongji::Tongji2_CY25-05_1
+Tongji2_CY25-05_1--17,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.5,4.2,80,329,335,True,False,4.1778,0.0,Tongji::Tongji2_CY25-05_1
+Tongji2_CY25-05_1--2,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.5,4.2,80,222,189,False,False,4.2478,0.0,Tongji::Tongji2_CY25-05_1
+Tongji2_CY25-05_1--5,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.5,4.2,80,339,479,True,False,4.1898,0.0,Tongji::Tongji2_CY25-05_1
+Tongji2_CY25-05_1--8,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.5,4.2,80,240,338,True,False,4.147,0.0,Tongji::Tongji2_CY25-05_1
+Tongji2_CY25-05_1--9,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.5,4.2,80,308,349,True,False,4.1106,0.0,Tongji::Tongji2_CY25-05_1
+Tongji2_CY35-05_1--1,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.5,4.2,80,419,1101,True,False,4.0429,0.0,Tongji::Tongji2_CY35-05_1
+Tongji2_CY35-05_1--2,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.5,4.2,80,569,1251,True,False,4.112,0.0,Tongji::Tongji2_CY35-05_1
+Tongji2_CY35-05_1--3,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.5,4.2,80,472,1206,True,False,4.0603,0.0,Tongji::Tongji2_CY35-05_1
+Tongji2_CY35-05_1--4,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.5,4.2,80,460,1150,True,False,4.0715,0.0,Tongji::Tongji2_CY35-05_1
+Tongji2_CY45-05_1--1,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.5,4.2,80,403,455,True,False,4.0094,0.0,Tongji::Tongji2_CY45-05_1
+Tongji2_CY45-05_1--10,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.5,4.2,80,400,399,False,False,4.0178,0.0,Tongji::Tongji2_CY45-05_1
+Tongji2_CY45-05_1--11,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.5,4.2,80,377,799,True,False,4.0012,0.0,Tongji::Tongji2_CY45-05_1
+Tongji2_CY45-05_1--12,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.5,4.2,80,435,799,True,False,4.0405,0.0,Tongji::Tongji2_CY45-05_1
+Tongji2_CY45-05_1--13,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.5,4.2,80,385,867,True,False,4.0142,0.0,Tongji::Tongji2_CY45-05_1
+Tongji2_CY45-05_1--14,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.5,4.2,80,387,863,True,False,4.0083,0.0,Tongji::Tongji2_CY45-05_1
+Tongji2_CY45-05_1--15,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.5,4.2,80,393,403,True,False,4.0281,0.0,Tongji::Tongji2_CY45-05_1
+Tongji2_CY45-05_1--16,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.5,4.2,80,404,595,True,False,4.0283,0.0,Tongji::Tongji2_CY45-05_1
+Tongji2_CY45-05_1--17,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.5,4.2,80,425,596,True,False,4.0416,0.0,Tongji::Tongji2_CY45-05_1
+Tongji2_CY45-05_1--18,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.5,4.2,80,384,596,True,False,4.0155,0.0,Tongji::Tongji2_CY45-05_1
+Tongji2_CY45-05_1--19,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.5,4.2,80,408,795,True,False,4.0317,0.0,Tongji::Tongji2_CY45-05_1
+Tongji2_CY45-05_1--2,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.5,4.2,80,413,453,True,False,4.0256,0.0,Tongji::Tongji2_CY45-05_1
+Tongji2_CY45-05_1--20,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.5,4.2,80,394,796,True,False,4.0255,0.0,Tongji::Tongji2_CY45-05_1
+Tongji2_CY45-05_1--21,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.5,4.2,80,435,901,True,False,4.0394,0.0,Tongji::Tongji2_CY45-05_1
+Tongji2_CY45-05_1--22,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.5,4.2,80,409,859,True,False,4.0272,0.0,Tongji::Tongji2_CY45-05_1
+Tongji2_CY45-05_1--23,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.5,4.2,80,432,918,True,False,4.0163,0.0,Tongji::Tongji2_CY45-05_1
+Tongji2_CY45-05_1--24,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.5,4.2,80,423,888,True,False,4.028,0.0,Tongji::Tongji2_CY45-05_1
+Tongji2_CY45-05_1--25,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.5,4.2,80,453,932,True,False,4.0638,0.0,Tongji::Tongji2_CY45-05_1
+Tongji2_CY45-05_1--26,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.5,4.2,80,407,853,True,False,4.0343,0.0,Tongji::Tongji2_CY45-05_1
+Tongji2_CY45-05_1--27,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.5,4.2,80,450,928,True,False,4.065,0.0,Tongji::Tongji2_CY45-05_1
+Tongji2_CY45-05_1--28,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.5,4.2,80,414,884,True,False,4.0427,0.0,Tongji::Tongji2_CY45-05_1
+Tongji2_CY45-05_1--7,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.5,4.2,80,399,399,True,False,4.0304,0.0,Tongji::Tongji2_CY45-05_1
+Tongji2_CY45-05_1--8,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.5,4.2,80,399,399,True,False,4.028,0.0,Tongji::Tongji2_CY45-05_1
+Tongji2_CY45-05_1--9,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),3.5,2.5,4.2,80,419,399,False,False,4.0301,0.0,Tongji::Tongji2_CY45-05_1
+Tongji3_CY25-05_1--1,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),2.5,2.5,4.2,80,481,935,True,False,4.2834,0.0,Tongji::Tongji3_CY25-05_1
+Tongji3_CY25-05_1--2,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),2.5,2.5,4.2,80,458,954,True,False,4.2819,0.0,Tongji::Tongji3_CY25-05_1
+Tongji3_CY25-05_1--3,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),2.5,2.5,4.2,80,469,993,True,False,4.2736,0.0,Tongji::Tongji3_CY25-05_1
+Tongji3_CY25-05_2--1,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),2.5,2.5,4.2,80,446,978,True,False,3.7848,0.0,Tongji::Tongji3_CY25-05_2
+Tongji3_CY25-05_2--2,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),2.5,2.5,4.2,80,435,957,True,False,3.7673,0.0,Tongji::Tongji3_CY25-05_2
+Tongji3_CY25-05_2--3,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),2.5,2.5,4.2,80,470,1025,True,False,3.7691,0.0,Tongji::Tongji3_CY25-05_2
+Tongji3_CY25-05_4--1,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),2.5,2.5,4.2,80,482,985,True,False,3.893,0.0,Tongji::Tongji3_CY25-05_4
+Tongji3_CY25-05_4--2,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),2.5,2.5,4.2,80,469,976,True,False,3.8766,0.0,Tongji::Tongji3_CY25-05_4
+Tongji3_CY25-05_4--3,Tongji,Internal,"NCA, NMC, NMC+NCA / Graphite(+Si)",Cylindrical 18650,Zhu et al. (2022),2.5,2.5,4.2,80,452,905,True,False,3.8864,0.0,Tongji::Tongji3_CY25-05_4
+HUST_1-1,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1542,1504,False,False,1.1411,0.0,HUST::9488dc91
+HUST_1-2,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,2755,2678,False,False,1.0985,0.0,HUST::9029bac3
+HUST_1-3,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1911,1858,False,False,1.0781,0.0,HUST::19b89acc
+HUST_1-4,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1549,1500,False,False,1.0593,0.0,HUST::72c8dcd9
+HUST_1-5,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,2033,1971,False,False,1.039,0.0,HUST::47bf62da
+HUST_1-6,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1179,1143,False,False,1.1369,0.0,HUST::348ecb2d
+HUST_1-7,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1726,1678,False,False,0.9561,0.0,HUST::704e9da5
+HUST_1-8,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,2359,2285,False,False,0.9322,0.0,HUST::c586c28b
+HUST_10-1,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1760,1702,False,False,0.8872,0.0,HUST::3ef7d0e0
+HUST_10-2,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1742,1697,False,False,0.9426,0.0,HUST::9e944d30
+HUST_10-3,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1901,1848,False,False,0.8703,0.0,HUST::96ef2810
+HUST_10-4,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1849,1811,False,False,1.1747,0.0,HUST::a71b5e8e
+HUST_10-5,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,2080,2030,False,False,1.0696,0.0,HUST::2ca534a9
+HUST_10-6,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,2344,2285,False,False,1.0746,0.0,HUST::22d2a281
+HUST_10-7,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1821,1783,False,False,1.081,0.0,HUST::39313ff5
+HUST_10-8,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1432,1400,False,False,1.106,0.0,HUST::ca4b6b33
+HUST_2-2,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,2716,2651,False,False,0.954,0.0,HUST::ce37385e
+HUST_2-3,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1810,1751,False,False,1.0778,0.0,HUST::926b8ba2
+HUST_2-4,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1545,1499,False,False,0.9217,0.0,HUST::b75d2d93
+HUST_2-5,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1441,1386,False,False,0.9339,0.0,HUST::fb25972b
+HUST_2-6,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1621,1572,False,False,0.9351,0.0,HUST::9304c861
+HUST_2-7,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,2261,2202,False,False,0.9264,0.0,HUST::abdec487
+HUST_2-8,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1531,1481,False,False,0.9964,0.0,HUST::a25476cd
+HUST_3-1,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1995,1938,False,False,0.9651,0.0,HUST::f922f705
+HUST_3-2,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,2353,2283,False,False,0.9301,0.0,HUST::dd46e7a4
+HUST_3-3,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1698,1649,False,False,0.8986,0.0,HUST::a215fb21
+HUST_3-4,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1829,1766,False,False,0.8217,0.0,HUST::37a37526
+HUST_3-5,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,2768,2657,False,False,1.0638,0.0,HUST::f4244840
+HUST_3-6,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,2575,2491,False,False,0.9482,0.0,HUST::1aaa5e95
+HUST_3-7,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,2569,2479,False,False,0.8397,0.0,HUST::fea3e146
+HUST_3-8,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,2412,2342,False,False,0.9217,0.0,HUST::339b04cb
+HUST_4-1,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,2278,2217,False,False,0.8228,0.0,HUST::619eaffb
+HUST_4-2,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1812,1782,False,False,1.23,0.0,HUST::8a475e88
+HUST_4-3,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1164,1142,False,False,1.0561,0.0,HUST::a5e01891
+HUST_4-4,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1528,1491,False,False,1.0197,0.0,HUST::b1f637ec
+HUST_4-5,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1600,1561,False,False,1.0336,0.0,HUST::ee00fa04
+HUST_4-6,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1420,1380,False,False,0.9936,0.0,HUST::9fd64242
+HUST_4-7,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,2272,2216,False,False,1.1478,0.0,HUST::f9311819
+HUST_4-8,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1747,1706,False,False,1.0475,0.0,HUST::2611596f
+HUST_5-1,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,2583,2507,False,False,0.9817,0.0,HUST::db253035
+HUST_5-2,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1981,1926,False,False,0.9804,0.0,HUST::167b0e61
+HUST_5-3,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,2764,2689,False,False,0.946,0.0,HUST::5a887028
+HUST_5-4,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,2025,1962,False,False,1.0362,0.0,HUST::5efca0f1
+HUST_5-5,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1634,1583,False,False,0.9965,0.0,HUST::95259a90
+HUST_5-6,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,2538,2460,False,False,0.9422,0.0,HUST::058f3891
+HUST_5-7,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1490,1448,False,False,0.8756,0.0,HUST::ad06abf6
+HUST_6-1,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1667,1609,False,False,1.0106,0.0,HUST::2b7418cf
+HUST_6-2,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1972,1908,False,False,0.9994,0.0,HUST::51f7bda7
+HUST_6-3,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1869,1804,False,False,0.9494,0.0,HUST::1e48d6ce
+HUST_6-4,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1779,1717,False,False,0.8579,0.0,HUST::627f4437
+HUST_6-5,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,2255,2178,False,False,0.8642,0.0,HUST::2e87f062
+HUST_6-6,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,2542,2468,False,False,1.0772,0.0,HUST::8ae10459
+HUST_6-8,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,2574,2450,False,False,0.9208,0.0,HUST::a80f8549
+HUST_7-1,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1752,1690,False,False,0.85,0.0,HUST::dea11aa0
+HUST_7-2,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,2088,2030,False,False,0.8919,0.0,HUST::13eb9620
+HUST_7-3,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1318,1295,False,False,1.1786,0.0,HUST::14b652c9
+HUST_7-4,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1421,1393,False,False,1.0822,0.0,HUST::7561edd5
+HUST_7-5,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1907,1873,False,False,1.1231,0.0,HUST::33fa7863
+HUST_7-6,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1450,1419,False,False,1.0322,0.0,HUST::b46159e0
+HUST_7-7,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1726,1685,False,False,1.0233,0.0,HUST::f799426a
+HUST_7-8,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1975,1938,False,False,1.1681,0.0,HUST::10c1f300
+HUST_8-1,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1338,1308,False,False,0.9881,0.0,HUST::45dc563f
+HUST_8-2,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,2100,2041,False,False,1.0014,0.0,HUST::428e2cc9
+HUST_8-3,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,2338,2290,False,False,1.0075,0.0,HUST::c595201c
+HUST_8-4,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1938,1885,False,False,0.9304,0.0,HUST::7f978619
+HUST_8-5,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1382,1348,False,False,1.05,0.0,HUST::7827adf1
+HUST_8-6,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,2436,2365,False,False,1.0281,0.0,HUST::9733a5d9
+HUST_8-7,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,2116,2047,False,False,0.9262,0.0,HUST::9c8fb032
+HUST_8-8,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1722,1679,False,False,0.9887,0.0,HUST::c1d94127
+HUST_9-1,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,2106,2057,False,False,0.976,0.0,HUST::5f2c0492
+HUST_9-2,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,2189,2143,False,False,1.1153,0.0,HUST::0f09a46b
+HUST_9-3,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1946,1905,False,False,1.016,0.0,HUST::e96bf8df
+HUST_9-4,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,2023,1975,False,False,0.9832,0.0,HUST::64e39170
+HUST_9-5,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,2230,2168,False,False,0.954,0.0,HUST::51cf4e22
+HUST_9-6,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,1793,1742,False,False,0.9504,0.0,HUST::eaa2bb36
+HUST_9-7,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,2061,2012,False,False,1.099,0.0,HUST::24ff27a9
+HUST_9-8,HUST,Internal,LFP / Graphite,Cylindrical 18650,Ma et al. (2022),1.1,2.0,3.6,80,2377,2308,False,False,0.9882,0.0,HUST::cec5f40e
+SDU_Battery_1,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,820,961,True,False,3.997,1.0,SDU::pooled_protocol
+SDU_Battery_10,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,399,436,True,False,4.0503,1.0,SDU::pooled_protocol
+SDU_Battery_11,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,543,555,True,False,4.0382,1.0,SDU::pooled_protocol
+SDU_Battery_12,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,465,486,True,False,4.0417,1.0,SDU::pooled_protocol
+SDU_Battery_13,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,498,521,True,False,4.0744,1.0,SDU::pooled_protocol
+SDU_Battery_14,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,485,511,True,False,4.0977,1.0,SDU::pooled_protocol
+SDU_Battery_15,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,560,586,True,False,4.0784,1.0,SDU::pooled_protocol
+SDU_Battery_16,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,565,586,True,False,4.0788,1.0,SDU::pooled_protocol
+SDU_Battery_17,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,411,410,False,False,4.2251,1.0,SDU::pooled_protocol
+SDU_Battery_18,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,441,441,True,False,4.1844,1.0,SDU::pooled_protocol
+SDU_Battery_19,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,416,416,True,False,4.2716,1.0,SDU::pooled_protocol
+SDU_Battery_2,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,789,895,True,False,4.0047,1.0,SDU::pooled_protocol
+SDU_Battery_20,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,423,416,False,False,4.2379,1.0,SDU::pooled_protocol
+SDU_Battery_21,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,484,486,True,False,4.2814,1.0,SDU::pooled_protocol
+SDU_Battery_22,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,493,491,False,False,4.2047,1.0,SDU::pooled_protocol
+SDU_Battery_23,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,413,486,True,False,3.1758,1.0,SDU::pooled_protocol
+SDU_Battery_24,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,365,441,True,False,3.1877,1.0,SDU::pooled_protocol
+SDU_Battery_25,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,355,441,True,False,3.1776,1.0,SDU::pooled_protocol
+SDU_Battery_26,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,480,546,True,False,3.1739,1.0,SDU::pooled_protocol
+SDU_Battery_27,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,410,491,True,False,3.1814,1.0,SDU::pooled_protocol
+SDU_Battery_28,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,389,461,True,False,3.1816,1.0,SDU::pooled_protocol
+SDU_Battery_29,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,395,491,True,False,3.1838,1.0,SDU::pooled_protocol
+SDU_Battery_3,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,694,856,True,False,4.0288,1.0,SDU::pooled_protocol
+SDU_Battery_30,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,374,446,True,False,3.19,1.0,SDU::pooled_protocol
+SDU_Battery_31,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,138,181,True,False,2.9739,1.0,SDU::pooled_protocol
+SDU_Battery_33,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,150,196,True,False,2.9796,1.0,SDU::pooled_protocol
+SDU_Battery_34,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,124,166,True,False,2.9725,1.0,SDU::pooled_protocol
+SDU_Battery_35,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,113,156,True,False,3.0254,1.0,SDU::pooled_protocol
+SDU_Battery_36,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,104,141,True,False,3.0167,1.0,SDU::pooled_protocol
+SDU_Battery_37,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,110,151,True,False,2.9851,1.0,SDU::pooled_protocol
+SDU_Battery_4,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,770,886,True,False,4.0162,1.0,SDU::pooled_protocol
+SDU_Battery_45,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,794,1121,True,False,3.4683,1.0,SDU::pooled_protocol
+SDU_Battery_46,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,760,1076,True,False,3.4991,1.0,SDU::pooled_protocol
+SDU_Battery_47,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,820,1126,True,False,3.4862,1.0,SDU::pooled_protocol
+SDU_Battery_48,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,762,1059,True,False,3.5038,1.0,SDU::pooled_protocol
+SDU_Battery_49,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,884,1351,True,False,3.2899,1.0,SDU::pooled_protocol
+SDU_Battery_5,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,845,1056,True,False,4.0313,1.0,SDU::pooled_protocol
+SDU_Battery_50,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,919,1414,True,False,3.3179,1.0,SDU::pooled_protocol
+SDU_Battery_51,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,927,1426,True,False,3.3232,1.0,SDU::pooled_protocol
+SDU_Battery_52,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,848,1251,True,False,3.3181,1.0,SDU::pooled_protocol
+SDU_Battery_53,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,104,126,True,False,3.048,1.0,SDU::pooled_protocol
+SDU_Battery_54,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,169,196,True,False,3.0122,1.0,SDU::pooled_protocol
+SDU_Battery_55,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,113,131,True,False,3.0383,1.0,SDU::pooled_protocol
+SDU_Battery_56,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,124,146,True,False,3.0063,1.0,SDU::pooled_protocol
+SDU_Battery_6,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,905,1116,True,False,4.0055,1.0,SDU::pooled_protocol
+SDU_Battery_61,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,373,396,True,False,3.1747,1.0,SDU::pooled_protocol
+SDU_Battery_62,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,415,436,True,False,3.1896,1.0,SDU::pooled_protocol
+SDU_Battery_63,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,329,366,True,False,3.2196,1.0,SDU::pooled_protocol
+SDU_Battery_64,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,389,416,True,False,3.1965,1.0,SDU::pooled_protocol
+SDU_Battery_65,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,245,235,False,False,3.3271,1.0,SDU::pooled_protocol
+SDU_Battery_66,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,284,276,False,False,3.2677,1.0,SDU::pooled_protocol
+SDU_Battery_67,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,185,186,True,False,3.3876,1.0,SDU::pooled_protocol
+SDU_Battery_68,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,199,196,False,False,3.3556,1.0,SDU::pooled_protocol
+SDU_Battery_7,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,890,1046,True,False,3.9875,1.0,SDU::pooled_protocol
+SDU_Battery_73,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,1180,1180,True,False,8.1181,1.0,SDU::pooled_protocol
+SDU_Battery_74,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,1320,1320,True,False,8.1134,1.0,SDU::pooled_protocol
+SDU_Battery_75,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,955,955,True,False,8.0847,1.0,SDU::pooled_protocol
+SDU_Battery_76,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,1049,1125,True,False,5.033,1.0,SDU::pooled_protocol
+SDU_Battery_77,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,1005,1071,True,False,5.0276,1.0,SDU::pooled_protocol
+SDU_Battery_78,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,959,1026,True,False,5.0232,1.0,SDU::pooled_protocol
+SDU_Battery_79,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,1024,1081,True,False,5.0311,1.0,SDU::pooled_protocol
+SDU_Battery_8,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,579,711,True,False,4.0575,1.0,SDU::pooled_protocol
+SDU_Battery_80,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,999,1065,True,False,5.0435,1.0,SDU::pooled_protocol
+SDU_Battery_81,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,1114,1191,True,False,5.0489,1.0,SDU::pooled_protocol
+SDU_Battery_82,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,1074,1145,True,False,5.0485,1.0,SDU::pooled_protocol
+SDU_Battery_83,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,933,1200,True,False,4.7257,1.0,SDU::pooled_protocol
+SDU_Battery_84,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,844,1136,True,False,4.6909,1.0,SDU::pooled_protocol
+SDU_Battery_85,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,1005,1206,True,False,4.6887,1.0,SDU::pooled_protocol
+SDU_Battery_86,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,859,1041,True,False,4.684,1.0,SDU::pooled_protocol
+SDU_Battery_9,SDU,Internal,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2025),2.4,3.0,4.2,80,383,416,True,False,4.0488,1.0,SDU::pooled_protocol
+SNL_18650_LFP_25C_0-100_0.5-3C_a,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),1.1,2.0,3.6,80,3197,4569,True,False,2.2438,1.0,SNL::SNL_18650_LFP_25C_0-100_0.5-3C
+SNL_18650_LFP_25C_0-100_0.5-3C_b,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),1.1,2.0,3.6,80,2902,4062,True,False,2.2495,1.0,SNL::SNL_18650_LFP_25C_0-100_0.5-3C
+SNL_18650_LFP_25C_0-100_0.5-3C_c,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),1.1,2.0,3.6,80,2325,3555,True,False,2.2363,1.0,SNL::SNL_18650_LFP_25C_0-100_0.5-3C
+SNL_18650_LFP_25C_0-100_0.5-3C_d,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),1.1,2.0,3.6,80,3139,4062,True,False,2.2735,1.0,SNL::SNL_18650_LFP_25C_0-100_0.5-3C
+SNL_18650_LFP_35C_0-100_0.5-1C_b,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),1.1,2.0,3.6,80,3162,3342,True,False,2.9053,1.0,SNL::SNL_18650_LFP_35C_0-100_0.5-1C
+SNL_18650_LFP_35C_0-100_0.5-1C_c,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),1.1,2.0,3.6,80,3308,3342,True,False,2.9255,0.0,SNL::SNL_18650_LFP_35C_0-100_0.5-1C
+SNL_18650_LFP_35C_0-100_0.5-1C_d,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),1.1,2.0,3.6,80,3768,3798,True,False,2.9225,1.0,SNL::SNL_18650_LFP_35C_0-100_0.5-1C
+SNL_18650_LFP_35C_0-100_0.5-2C_a,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),1.1,2.0,3.6,80,3842,3856,True,False,2.4423,1.0,SNL::SNL_18650_LFP_35C_0-100_0.5-2C
+SNL_18650_LFP_35C_0-100_0.5-2C_b,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),1.1,2.0,3.6,80,2651,3598,True,False,2.3999,1.0,SNL::SNL_18650_LFP_35C_0-100_0.5-2C
+SNL_18650_NCA_15C_0-100_0.5-1C_a,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),2.88,2.5,4.2,80,331,522,True,False,2.7353,1.0,SNL::SNL_18650_NCA_15C_0-100_0.5-1C
+SNL_18650_NCA_15C_0-100_0.5-1C_b,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),2.88,2.5,4.2,80,632,918,True,False,2.7258,1.0,SNL::SNL_18650_NCA_15C_0-100_0.5-1C
+SNL_18650_NCA_15C_0-100_0.5-2C_a,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),2.88,2.5,4.2,80,226,916,True,False,2.3407,1.0,SNL::SNL_18650_NCA_15C_0-100_0.5-2C
+SNL_18650_NCA_15C_0-100_0.5-2C_b,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),2.88,2.5,4.2,80,250,784,True,False,2.3386,1.0,SNL::SNL_18650_NCA_15C_0-100_0.5-2C
+SNL_18650_NCA_25C_0-100_0.5-0.5C_a,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),3.2,2.5,4.2,80,296,513,True,False,4.0522,1.0,SNL::SNL_18650_NCA_25C_0-100_0.5-0.5C
+SNL_18650_NCA_25C_0-100_0.5-0.5C_b,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),3.2,2.5,4.2,80,180,916,True,False,4.1208,1.0,SNL::SNL_18650_NCA_25C_0-100_0.5-0.5C
+SNL_18650_NCA_25C_0-100_0.5-1C_a,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),3.2,2.5,4.2,80,378,654,True,False,2.9376,1.0,SNL::SNL_18650_NCA_25C_0-100_0.5-1C
+SNL_18650_NCA_25C_0-100_0.5-1C_b,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),3.2,2.5,4.2,80,310,522,True,False,2.9192,1.0,SNL::SNL_18650_NCA_25C_0-100_0.5-1C
+SNL_18650_NCA_25C_0-100_0.5-1C_c,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),3.2,2.5,4.2,80,333,522,True,False,2.996,1.0,SNL::SNL_18650_NCA_25C_0-100_0.5-1C
+SNL_18650_NCA_25C_0-100_0.5-1C_d,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),3.2,2.5,4.2,80,382,654,True,False,2.9662,1.0,SNL::SNL_18650_NCA_25C_0-100_0.5-1C
+SNL_18650_NCA_25C_0-100_0.5-2C_a,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),3.2,2.5,4.2,80,335,786,True,False,2.5245,1.0,SNL::SNL_18650_NCA_25C_0-100_0.5-2C
+SNL_18650_NCA_25C_0-100_0.5-2C_b,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),3.2,2.5,4.2,80,320,786,True,False,2.4239,1.0,SNL::SNL_18650_NCA_25C_0-100_0.5-2C
+SNL_18650_NCA_25C_20-80_0.5-0.5C_a,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),3.2,2.5,4.2,80,711,1123,True,False,2.6409,1.0,SNL::SNL_18650_NCA_25C_20-80_0.5-0.5C
+SNL_18650_NCA_25C_20-80_0.5-0.5C_b,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),3.2,2.5,4.2,80,976,1250,True,False,2.6368,1.0,SNL::SNL_18650_NCA_25C_20-80_0.5-0.5C
+SNL_18650_NCA_25C_20-80_0.5-0.5C_c,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),3.2,2.5,4.2,80,792,1251,True,False,2.6181,1.0,SNL::SNL_18650_NCA_25C_20-80_0.5-0.5C
+SNL_18650_NCA_25C_20-80_0.5-0.5C_d,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),3.2,2.5,4.2,80,840,1509,True,False,2.5814,1.0,SNL::SNL_18650_NCA_25C_20-80_0.5-0.5C
+SNL_18650_NCA_35C_0-100_0.5-1C_a,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),3.2,2.5,4.2,80,395,515,True,False,3.1907,1.0,SNL::SNL_18650_NCA_35C_0-100_0.5-1C
+SNL_18650_NCA_35C_0-100_0.5-1C_b,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),3.2,2.5,4.2,80,337,464,True,False,3.1603,1.0,SNL::SNL_18650_NCA_35C_0-100_0.5-1C
+SNL_18650_NCA_35C_0-100_0.5-1C_c,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),3.2,2.5,4.2,80,406,515,True,False,3.0674,0.0,SNL::SNL_18650_NCA_35C_0-100_0.5-1C
+SNL_18650_NCA_35C_0-100_0.5-1C_d,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),3.2,2.5,4.2,80,444,654,True,False,3.0919,1.0,SNL::SNL_18650_NCA_35C_0-100_0.5-1C
+SNL_18650_NCA_35C_0-100_0.5-2C_a,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),3.2,2.5,4.2,80,263,654,True,False,2.6677,1.0,SNL::SNL_18650_NCA_35C_0-100_0.5-2C
+SNL_18650_NCA_35C_0-100_0.5-2C_b,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),3.2,2.5,4.2,80,229,786,True,False,2.6141,1.0,SNL::SNL_18650_NCA_35C_0-100_0.5-2C
+SNL_18650_NMC_15C_0-100_0.5-1C_a,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),2.7,2.0,4.2,80,147,513,True,False,2.6637,1.0,SNL::SNL_18650_NMC_15C_0-100_0.5-1C
+SNL_18650_NMC_15C_0-100_0.5-1C_b,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),2.7,2.0,4.2,80,143,513,True,False,2.6559,1.0,SNL::SNL_18650_NMC_15C_0-100_0.5-1C
+SNL_18650_NMC_15C_0-100_0.5-2C_a,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),2.7,2.0,4.2,80,152,389,True,False,2.2591,1.0,SNL::SNL_18650_NMC_15C_0-100_0.5-2C
+SNL_18650_NMC_15C_0-100_0.5-2C_b,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),2.7,2.0,4.2,80,143,389,True,False,2.2437,1.0,SNL::SNL_18650_NMC_15C_0-100_0.5-2C
+SNL_18650_NMC_25C_0-100_0.5-0.5C_b,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),3.0,2.0,4.2,80,506,679,True,False,3.9614,1.0,SNL::SNL_18650_NMC_25C_0-100_0.5-0.5C
+SNL_18650_NMC_25C_0-100_0.5-1C_a,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),3.0,2.0,4.2,80,406,521,True,False,3.0053,1.0,SNL::SNL_18650_NMC_25C_0-100_0.5-1C
+SNL_18650_NMC_25C_0-100_0.5-1C_b,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),3.0,2.0,4.2,80,468,785,True,False,2.982,1.0,SNL::SNL_18650_NMC_25C_0-100_0.5-1C
+SNL_18650_NMC_25C_0-100_0.5-1C_c,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),3.0,2.0,4.2,80,333,397,True,False,2.9663,1.0,SNL::SNL_18650_NMC_25C_0-100_0.5-1C
+SNL_18650_NMC_25C_0-100_0.5-1C_d,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),3.0,2.0,4.2,80,391,529,True,False,3.0056,1.0,SNL::SNL_18650_NMC_25C_0-100_0.5-1C
+SNL_18650_NMC_25C_0-100_0.5-2C_a,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),3.0,2.0,4.2,80,333,661,True,False,2.4576,1.0,SNL::SNL_18650_NMC_25C_0-100_0.5-2C
+SNL_18650_NMC_25C_0-100_0.5-2C_b,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),3.0,2.0,4.2,80,492,1321,True,False,2.4554,1.0,SNL::SNL_18650_NMC_25C_0-100_0.5-2C
+SNL_18650_NMC_25C_0-100_0.5-3C_a,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),3.0,2.0,4.2,80,422,730,True,False,2.4049,1.0,SNL::SNL_18650_NMC_25C_0-100_0.5-3C
+SNL_18650_NMC_25C_0-100_0.5-3C_b,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),3.0,2.0,4.2,80,428,552,True,False,2.4142,1.0,SNL::SNL_18650_NMC_25C_0-100_0.5-3C
+SNL_18650_NMC_25C_0-100_0.5-3C_c,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),3.0,2.0,4.2,80,602,698,True,False,2.3995,1.0,SNL::SNL_18650_NMC_25C_0-100_0.5-3C
+SNL_18650_NMC_25C_0-100_0.5-3C_d,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),3.0,2.0,4.2,80,600,905,True,False,2.4176,1.0,SNL::SNL_18650_NMC_25C_0-100_0.5-3C
+SNL_18650_NMC_35C_0-100_0.5-1C_a,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),3.0,2.0,4.2,80,500,786,True,False,2.9463,1.0,SNL::SNL_18650_NMC_35C_0-100_0.5-1C
+SNL_18650_NMC_35C_0-100_0.5-1C_b,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),3.0,2.0,4.2,80,523,786,True,False,2.933,1.0,SNL::SNL_18650_NMC_35C_0-100_0.5-1C
+SNL_18650_NMC_35C_0-100_0.5-1C_c,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),3.0,2.0,4.2,80,637,785,True,False,2.9462,1.0,SNL::SNL_18650_NMC_35C_0-100_0.5-1C
+SNL_18650_NMC_35C_0-100_0.5-1C_d,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),3.0,2.0,4.2,80,592,786,True,False,2.9267,1.0,SNL::SNL_18650_NMC_35C_0-100_0.5-1C
+SNL_18650_NMC_35C_0-100_0.5-2C_a,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),3.0,2.0,4.2,80,639,786,True,False,2.5308,1.0,SNL::SNL_18650_NMC_35C_0-100_0.5-2C
+SNL_18650_NMC_35C_0-100_0.5-2C_b,SNL,Internal,"LFP, NCA, NMC / Graphite",Cylindrical 18650,Preger et al. (2020),3.0,2.0,4.2,80,566,772,True,False,2.4699,1.0,SNL::SNL_18650_NMC_35C_0-100_0.5-2C
+ZN-coin_202_20231213213655_03_3,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.00045,0.8,1.8,80,359,391,True,False,0.2747,0.0,ZN-coin::ZN-coin_202
+ZN-coin_202_20231213213655_03_4,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000472,0.8,1.8,80,223,391,True,False,0.2695,0.0,ZN-coin::ZN-coin_202
+ZN-coin_202_20231213213655_03_5,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000453,0.8,1.8,80,287,391,True,False,0.248,0.0,ZN-coin::ZN-coin_202
+ZN-coin_204-1_20231205230212_07_1,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000459,0.8,1.8,80,100,391,True,True,0.217,0.0,ZN-coin::ZN-coin_204
+ZN-coin_204-2_20231205230217_07_2,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000453,0.8,1.8,80,107,391,True,False,0.2103,0.0,ZN-coin::ZN-coin_204
+ZN-coin_204-3_20231205230221_07_3,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000423,0.8,1.8,80,111,391,True,False,0.2222,0.0,ZN-coin::ZN-coin_204
+ZN-coin_205-1_20231205230230_07_4,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000458,0.8,1.8,80,168,391,True,False,0.2485,0.0,ZN-coin::ZN-coin_205
+ZN-coin_205-2_20231205230234_07_5,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000414,0.8,1.8,80,370,391,True,False,0.2572,0.0,ZN-coin::ZN-coin_205
+ZN-coin_205-3_20231205230239_07_6,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000477,0.8,1.8,80,322,391,True,False,0.2494,0.0,ZN-coin::ZN-coin_205
+ZN-coin_209-1_20231205230248_07_7,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000384,0.8,1.8,80,219,391,True,False,0.2693,0.0,ZN-coin::ZN-coin_209
+ZN-coin_209-2_20231205230252_07_8,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000347,0.8,1.8,80,172,391,True,False,0.2746,0.0,ZN-coin::ZN-coin_209
+ZN-coin_402-1_20231209225636_01_1,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000436,0.8,1.8,80,104,391,True,False,0.2662,0.0,ZN-coin::ZN-coin_402
+ZN-coin_402-2_20231209225727_01_2,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000419,0.8,1.8,80,117,391,True,False,0.2538,0.0,ZN-coin::ZN-coin_402
+ZN-coin_402-3_20231209225844_01_3,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000351,0.8,1.8,80,159,391,True,False,0.2281,0.0,ZN-coin::ZN-coin_402
+ZN-coin_403-1_20231209225922_01_4,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000408,0.8,1.8,80,109,391,True,False,0.3036,0.0,ZN-coin::ZN-coin_403
+ZN-coin_404-3_20231209231250_08_1,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000418,0.8,1.8,80,116,391,True,False,0.2276,0.0,ZN-coin::ZN-coin_404
+ZN-coin_405-1_20231209231331_08_2,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000406,0.8,1.8,80,136,391,True,False,0.2457,0.0,ZN-coin::ZN-coin_405
+ZN-coin_405-2_20231209231413_08_3,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000396,0.8,1.8,80,114,391,True,False,0.2459,0.0,ZN-coin::ZN-coin_405
+ZN-coin_405-3_20231209231450_08_4,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000396,0.8,1.8,80,138,391,True,False,0.2368,0.0,ZN-coin::ZN-coin_405
+ZN-coin_406-1_20231209231531_08_5,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000353,0.8,1.8,80,178,391,True,False,0.2362,0.0,ZN-coin::ZN-coin_406
+ZN-coin_406-2_20231209231604_08_6,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000361,0.8,1.8,80,146,391,True,False,0.2272,0.0,ZN-coin::ZN-coin_406
+ZN-coin_406-3_20231209231637_08_7,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000361,0.8,1.8,80,174,391,True,False,0.2313,0.0,ZN-coin::ZN-coin_406
+ZN-coin_407-1_20231209231725_08_8,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000411,0.8,1.8,80,112,391,True,False,0.2387,0.0,ZN-coin::ZN-coin_407
+ZN-coin_407-3_20231209231841_02_2,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000379,0.8,1.8,80,126,391,True,False,0.2171,0.0,ZN-coin::ZN-coin_407
+ZN-coin_408-1_20231209231918_02_3,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000409,0.8,1.8,80,136,391,True,False,0.2774,0.0,ZN-coin::ZN-coin_408
+ZN-coin_408-2_20231209231947_02_4,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000335,0.8,1.8,80,125,391,True,False,0.2132,0.0,ZN-coin::ZN-coin_408
+ZN-coin_408-3_20231209232028_05_1,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.00038,0.8,1.8,80,119,391,True,False,0.2728,0.0,ZN-coin::ZN-coin_408
+ZN-coin_409-1_20231209232338_05_2,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000368,0.8,1.8,80,167,391,True,False,0.2326,0.0,ZN-coin::ZN-coin_409
+ZN-coin_409-2_20231209232422_05_3,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000331,0.8,1.8,80,210,391,True,False,0.2449,0.0,ZN-coin::ZN-coin_409
+ZN-coin_409-3_20231209232500_05_4,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000351,0.8,1.8,80,135,391,True,False,0.2371,0.0,ZN-coin::ZN-coin_409
+ZN-coin_410-1_20231209232559_09_1,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000431,0.8,1.8,80,106,391,True,False,0.2701,0.0,ZN-coin::ZN-coin_410
+ZN-coin_410-2_20231209232626_09_2,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.00041,0.8,1.8,80,140,391,True,False,0.2683,0.0,ZN-coin::ZN-coin_410
+ZN-coin_410-3_20231209232707_09_3,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000404,0.8,1.8,80,124,391,True,False,0.2671,0.0,ZN-coin::ZN-coin_410
+ZN-coin_411-1_20231209232756_09_4,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000401,0.8,1.8,80,147,391,True,False,0.2544,0.0,ZN-coin::ZN-coin_411
+ZN-coin_411-2_20231209232834_09_5,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000385,0.8,1.8,80,54,391,True,True,0.2932,0.0,ZN-coin::ZN-coin_411
+ZN-coin_412-1_20231209232958_09_7,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000377,0.8,1.8,80,245,391,True,False,0.2742,0.0,ZN-coin::ZN-coin_412
+ZN-coin_412-2_20231209233028_09_8,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000403,0.8,1.8,80,172,391,True,False,0.2513,0.0,ZN-coin::ZN-coin_412
+ZN-coin_412-3_20231209233120_06_1,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000371,0.8,1.8,80,284,391,True,False,0.2745,0.0,ZN-coin::ZN-coin_412
+ZN-coin_413-1_20231209233202_06_2,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000418,0.8,1.8,80,190,391,True,False,0.2705,0.0,ZN-coin::ZN-coin_413
+ZN-coin_414-2_20231209233354_06_6,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000419,0.8,1.8,80,118,391,True,False,0.2523,0.0,ZN-coin::ZN-coin_414
+ZN-coin_414-3_20231209233430_06_7,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000391,0.8,1.8,80,108,391,True,False,0.2204,0.0,ZN-coin::ZN-coin_414
+ZN-coin_415-1_20231209233508_06_8,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000396,0.8,1.8,80,183,391,True,False,0.2527,0.0,ZN-coin::ZN-coin_415
+ZN-coin_415-2_20231209233606_10_1,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000382,0.8,1.8,80,159,391,True,False,0.2469,0.0,ZN-coin::ZN-coin_415
+ZN-coin_415-3_20231209233637_10_2,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000384,0.8,1.8,80,201,391,True,False,0.2767,0.0,ZN-coin::ZN-coin_415
+ZN-coin_416-2_20231209233822_10_4,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000412,0.8,1.8,80,174,391,True,False,0.2471,0.0,ZN-coin::ZN-coin_416
+ZN-coin_416-3_20231209233856_10_5,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000421,0.8,1.8,80,142,391,True,False,0.2425,0.0,ZN-coin::ZN-coin_416
+ZN-coin_417-3_20231209234058_10_8,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000394,0.8,1.8,80,151,391,True,False,0.2531,0.0,ZN-coin::ZN-coin_417
+ZN-coin_418-1_20231209234141_11_1,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000342,0.8,1.8,80,103,129,True,False,0.2178,0.0,ZN-coin::ZN-coin_418
+ZN-coin_418-2_20231209234209_11_2,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000371,0.8,1.8,80,215,391,True,False,0.2749,0.0,ZN-coin::ZN-coin_418
+ZN-coin_418-3_20231209234252_11_3,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.00035,0.8,1.8,80,189,391,True,False,0.2407,0.0,ZN-coin::ZN-coin_418
+ZN-coin_419-1_20231209234331_11_4,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000376,0.8,1.8,80,95,391,True,True,0.2221,0.0,ZN-coin::ZN-coin_419
+ZN-coin_419-2_20231209234357_11_5,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.00037,0.8,1.8,80,90,391,True,True,0.2108,0.0,ZN-coin::ZN-coin_419
+ZN-coin_419-3_20231209234510_11_6,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000384,0.8,1.8,80,73,391,True,True,0.2404,0.0,ZN-coin::ZN-coin_419
+ZN-coin_420-1_20231205230010_01_1,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000343,0.8,1.8,80,107,391,True,False,0.1886,0.0,ZN-coin::ZN-coin_420
+ZN-coin_420-2_20231205230013_01_2,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000329,0.8,1.8,80,18,48,True,True,0.1878,0.0,ZN-coin::ZN-coin_420
+ZN-coin_420-3_20231205230017_01_3,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000326,0.8,1.8,80,112,391,True,False,0.2059,0.0,ZN-coin::ZN-coin_420
+ZN-coin_421-1_20231205230023_01_4,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000296,0.8,1.8,80,51,100,True,True,0.1565,0.0,ZN-coin::ZN-coin_421
+ZN-coin_421-3_20231205230030_01_6,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000317,0.8,1.8,80,90,391,True,True,0.1721,0.0,ZN-coin::ZN-coin_421
+ZN-coin_422-1_20231205230039_01_7,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000356,0.8,1.8,80,136,391,True,False,0.1837,0.0,ZN-coin::ZN-coin_422
+ZN-coin_422-2_20231205230043_01_8,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000372,0.8,1.8,80,50,153,True,True,0.1894,0.0,ZN-coin::ZN-coin_422
+ZN-coin_422-3_20231205230049_02_1,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000384,0.8,1.8,80,118,391,True,False,0.208,0.0,ZN-coin::ZN-coin_422
+ZN-coin_423-1_20231205230055_02_2,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000343,0.8,1.8,80,104,391,True,False,0.1906,0.0,ZN-coin::ZN-coin_423
+ZN-coin_423-2_20231205230059_02_3,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000337,0.8,1.8,80,75,391,True,True,0.1735,0.0,ZN-coin::ZN-coin_423
+ZN-coin_423-3_20231205230102_02_4,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000337,0.8,1.8,80,70,391,True,True,0.1676,0.0,ZN-coin::ZN-coin_423
+ZN-coin_424-1_20231205230107_02_5,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000296,0.8,1.8,80,30,55,True,True,0.158,0.0,ZN-coin::ZN-coin_424
+ZN-coin_424-3_20231205230114_02_7,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000307,0.8,1.8,80,28,51,True,True,0.1634,0.0,ZN-coin::ZN-coin_424
+ZN-coin_425-1_20231205230120_02_8,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000367,0.8,1.8,80,98,391,True,True,0.217,0.0,ZN-coin::ZN-coin_425
+ZN-coin_425-2_20231205230124_03_1,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000367,0.8,1.8,80,108,391,True,False,0.2197,0.0,ZN-coin::ZN-coin_425
+ZN-coin_426-1_20231205230136_03_3,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000345,0.8,1.8,80,62,391,True,True,0.1799,0.0,ZN-coin::ZN-coin_426
+ZN-coin_426-2_20231205230139_03_4,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000324,0.8,1.8,80,63,391,True,True,0.1758,0.0,ZN-coin::ZN-coin_426
+ZN-coin_426-3_20231205230143_03_5,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000313,0.8,1.8,80,90,391,True,True,0.161,0.0,ZN-coin::ZN-coin_426
+ZN-coin_427-1_20231205230153_03_7,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000283,0.8,1.8,80,21,41,True,True,0.1575,0.0,ZN-coin::ZN-coin_427
+ZN-coin_428-1_20231212185048_01_2,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000432,0.8,1.8,80,187,391,True,False,0.3678,0.0,ZN-coin::ZN-coin_428
+ZN-coin_428-2_20231212185058_01_4,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000483,0.8,1.8,80,101,128,True,False,0.4046,0.0,ZN-coin::ZN-coin_428
+ZN-coin_429-1_20231212185129_01_5,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000473,0.8,1.8,80,137,391,True,False,0.417,0.0,ZN-coin::ZN-coin_429
+ZN-coin_429-2_20231212185157_01_8,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000479,0.8,1.8,80,204,391,True,False,0.4172,0.0,ZN-coin::ZN-coin_429
+ZN-coin_430-1_20231212185250_02_6,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000466,0.8,1.8,80,144,391,True,False,0.5151,0.0,ZN-coin::ZN-coin_430
+ZN-coin_430-2_20231212185305_02_7,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000458,0.8,1.8,80,200,391,True,False,0.4135,0.0,ZN-coin::ZN-coin_430
+ZN-coin_430-3_20231212185323_03_2,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000537,0.8,1.8,80,63,63,True,True,1.2215,0.0,ZN-coin::ZN-coin_430
+ZN-coin_432-2_20231227204437_01_2,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000294,0.8,1.8,80,341,333,False,False,0.4061,0.0,ZN-coin::ZN-coin_432
+ZN-coin_432-3_20231227204518_01_3,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.00032,0.8,1.8,80,923,893,False,False,0.4769,0.0,ZN-coin::ZN-coin_432
+ZN-coin_433-1_20231227204534_01_4,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000321,0.8,1.8,80,974,1013,True,False,0.4267,0.0,ZN-coin::ZN-coin_433
+ZN-coin_433-2_20231227204539_01_5,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000329,0.8,1.8,80,815,977,True,False,0.4425,0.0,ZN-coin::ZN-coin_433
+ZN-coin_433-3_20231227204544_01_6,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000345,0.8,1.8,80,770,1103,True,False,0.454,0.0,ZN-coin::ZN-coin_433
+ZN-coin_434-1_20231227204606_01_7,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000342,0.8,1.8,80,837,1004,True,False,0.4499,0.0,ZN-coin::ZN-coin_434
+ZN-coin_434-2_20231227204612_01_8,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000304,0.8,1.8,80,1010,1038,True,False,0.4083,0.0,ZN-coin::ZN-coin_434
+ZN-coin_434-3_20231227204618_03_1,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000339,0.8,1.8,80,891,990,True,False,0.4511,0.0,ZN-coin::ZN-coin_434
+ZN-coin_435-1_20231227204625_03_2,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.00032,0.8,1.8,80,888,993,True,False,0.4364,0.0,ZN-coin::ZN-coin_435
+ZN-coin_435-2_20231227204630_03_3,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000327,0.8,1.8,80,630,830,True,False,0.446,0.0,ZN-coin::ZN-coin_435
+ZN-coin_435-3_20231227204635_03_4,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000334,0.8,1.8,80,603,1099,True,False,0.4737,0.0,ZN-coin::ZN-coin_435
+ZN-coin_436-1_20231227204646_03_5,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000222,0.8,1.8,80,1402,1652,True,False,0.246,0.0,ZN-coin::ZN-coin_436
+ZN-coin_436-2_20231227204653_03_6,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000222,0.8,1.8,80,1621,1583,False,False,0.2457,0.0,ZN-coin::ZN-coin_436
+ZN-coin_436-3_20231227204657_03_7,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000224,0.8,1.8,80,1232,1645,True,False,0.2494,0.0,ZN-coin::ZN-coin_436
+ZN-coin_437-1_20231227204706_03_8,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000245,0.8,1.8,80,1165,1478,True,False,0.2801,0.0,ZN-coin::ZN-coin_437
+ZN-coin_437-2_20231227204712_04_1,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000222,0.8,1.8,80,1281,1737,True,False,0.2325,0.0,ZN-coin::ZN-coin_437
+ZN-coin_437-3_20231227204717_04_2,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.00023,0.8,1.8,80,1481,1537,True,False,0.2564,0.0,ZN-coin::ZN-coin_437
+ZN-coin_438-1_20231227204743_04_3,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000228,0.8,1.8,80,765,848,True,False,0.2608,0.0,ZN-coin::ZN-coin_438
+ZN-coin_438-2_20231227204748_04_4,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000231,0.8,1.8,80,1377,1540,True,False,0.2629,0.0,ZN-coin::ZN-coin_438
+ZN-coin_438-3_20231227204754_04_5,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000219,0.8,1.8,80,1082,1676,True,False,0.2444,0.0,ZN-coin::ZN-coin_438
+ZN-coin_439-1_20231227204804_04_6,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000236,0.8,1.8,80,447,508,True,False,0.2701,0.0,ZN-coin::ZN-coin_439
+ZN-coin_439-2_20231227204810_04_7,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000232,0.8,1.8,80,1380,1559,True,False,0.2596,0.0,ZN-coin::ZN-coin_439
+ZN-coin_439-3_20231227204817_04_8,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000244,0.8,1.8,80,1173,1482,True,False,0.2857,0.0,ZN-coin::ZN-coin_439
+ZN-coin_440-1_20231227204827_08_1,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000385,0.8,1.8,80,1023,1401,True,False,0.3121,0.0,ZN-coin::ZN-coin_440
+ZN-coin_440-2_20231227204832_08_2,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000381,0.8,1.8,80,186,1355,True,False,0.3061,0.0,ZN-coin::ZN-coin_440
+ZN-coin_440-3_20231227204837_08_3,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000369,0.8,1.8,80,197,1405,True,False,0.2942,0.0,ZN-coin::ZN-coin_440
+ZN-coin_441-1_20231227204855_08_4,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000242,0.8,1.8,80,219,221,True,False,0.2904,0.0,ZN-coin::ZN-coin_441
+ZN-coin_442-1_20240104212418_09_1,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000323,0.8,1.8,80,442,526,True,False,0.3674,0.0,ZN-coin::ZN-coin_442
+ZN-coin_442-2_20240104212424_09_2,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000317,0.8,1.8,80,322,662,True,False,0.3557,0.0,ZN-coin::ZN-coin_442
+ZN-coin_442-3_20240104212433_09_3,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000383,0.8,1.8,80,237,508,True,False,0.4283,0.0,ZN-coin::ZN-coin_442
+ZN-coin_443-2_20240104212500_09_5,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000387,0.8,1.8,80,175,559,True,False,0.4263,0.0,ZN-coin::ZN-coin_443
+ZN-coin_445-1_20240104212517_09_7,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000398,0.8,1.8,80,365,460,True,False,0.4292,0.0,ZN-coin::ZN-coin_445
+ZN-coin_445-2_20240104212521_09_8,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000412,0.8,1.8,80,415,421,True,False,0.4453,0.0,ZN-coin::ZN-coin_445
+ZN-coin_445-3_20240104212530_07_1,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000401,0.8,1.8,80,183,319,True,False,0.4194,0.0,ZN-coin::ZN-coin_445
+ZN-coin_446-1_20240104212538_07_2,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000342,0.8,1.8,80,139,154,True,False,0.4217,0.0,ZN-coin::ZN-coin_446
+ZN-coin_450-1_20240116203402_01_2_Batch-3,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.00033,0.8,1.8,80,567,794,True,False,0.2944,0.0,ZN-coin::ZN-coin_450
+ZN-coin_450-2_20240116203410_01_4_Batch-3,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000376,0.8,1.8,80,402,794,True,False,0.3296,0.0,ZN-coin::ZN-coin_450
+ZN-coin_450-3_20240116203417_03_3_Batch-3,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000345,0.8,1.8,80,505,794,True,False,0.3217,0.0,ZN-coin::ZN-coin_450
+ZN-coin_451-1_20240116203425_03_4_Batch-3,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000386,0.8,1.8,80,749,794,True,False,0.3347,0.0,ZN-coin::ZN-coin_451
+ZN-coin_453-1_20240116203617_08_6_Batch-3,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000211,0.8,1.8,80,13,300,True,True,0.1807,0.0,ZN-coin::ZN-coin_453
+ZN-coin_453-2_20240116203622_08_7_Batch-3,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000217,0.8,1.8,80,12,591,True,True,0.1811,0.0,ZN-coin::ZN-coin_453
+ZN-coin_453-3_20240116203627_08_8_Batch-3,ZN-coin,Internal,MnO2 / Zn (Aqueous),Coin,Tan et al. (2025),0.000208,0.8,1.8,80,13,91,True,True,0.1694,0.0,ZN-coin::ZN-coin_453
+NA-ion_270040-1-2-63,NA-ion,External,Na-ion (undisclosed),Cylindrical 18650,Tan et al. (2025),1.0,2.0,4.0,80,177,235,True,False,0.3171,0.0,NA-ion::external
+NA-ion_270040-1-3-62,NA-ion,External,Na-ion (undisclosed),Cylindrical 18650,Tan et al. (2025),1.0,2.0,4.0,80,268,175,False,False,0.4118,0.0,NA-ion::external
+NA-ion_270040-1-5-60,NA-ion,External,Na-ion (undisclosed),Cylindrical 18650,Tan et al. (2025),1.0,2.0,4.0,80,165,236,True,False,0.3161,0.0,NA-ion::external
+NA-ion_270040-1-6-59,NA-ion,External,Na-ion (undisclosed),Cylindrical 18650,Tan et al. (2025),1.0,2.0,4.0,80,201,240,True,False,0.3094,0.0,NA-ion::external
+NA-ion_270040-1-7-58,NA-ion,External,Na-ion (undisclosed),Cylindrical 18650,Tan et al. (2025),1.0,2.0,4.0,80,214,223,True,False,0.3288,0.0,NA-ion::external
+NA-ion_270040-1-8-57,NA-ion,External,Na-ion (undisclosed),Cylindrical 18650,Tan et al. (2025),1.0,2.0,4.0,80,307,240,False,False,0.3046,0.0,NA-ion::external
+NA-ion_270040-2-2-12,NA-ion,External,Na-ion (undisclosed),Cylindrical 18650,Tan et al. (2025),1.0,2.0,4.0,80,158,128,False,False,0.5592,0.0,NA-ion::external
+NA-ion_270040-2-5-12,NA-ion,External,Na-ion (undisclosed),Cylindrical 18650,Tan et al. (2025),1.0,2.0,4.0,80,117,129,True,False,0.5606,0.0,NA-ion::external
+NA-ion_270040-3-1-56,NA-ion,External,Na-ion (undisclosed),Cylindrical 18650,Tan et al. (2025),1.0,2.0,4.0,80,128,205,True,False,0.3635,0.0,NA-ion::external
+NA-ion_270040-3-2-55,NA-ion,External,Na-ion (undisclosed),Cylindrical 18650,Tan et al. (2025),1.0,2.0,4.0,80,200,215,True,False,0.341,0.0,NA-ion::external
+NA-ion_270040-3-3-54,NA-ion,External,Na-ion (undisclosed),Cylindrical 18650,Tan et al. (2025),1.0,2.0,4.0,80,132,233,True,False,0.3236,0.0,NA-ion::external
+NA-ion_270040-3-4-53,NA-ion,External,Na-ion (undisclosed),Cylindrical 18650,Tan et al. (2025),1.0,2.0,4.0,80,184,225,True,False,0.3275,0.0,NA-ion::external
+NA-ion_270040-3-5-52,NA-ion,External,Na-ion (undisclosed),Cylindrical 18650,Tan et al. (2025),1.0,2.0,4.0,80,231,251,True,False,0.2956,0.0,NA-ion::external
+NA-ion_270040-3-7-50,NA-ion,External,Na-ion (undisclosed),Cylindrical 18650,Tan et al. (2025),1.0,2.0,4.0,80,108,184,True,False,0.3983,0.0,NA-ion::external
+NA-ion_270040-3-8-49,NA-ion,External,Na-ion (undisclosed),Cylindrical 18650,Tan et al. (2025),1.0,2.0,4.0,80,251,251,True,False,0.2932,0.0,NA-ion::external
+NA-ion_270040-4-1-48,NA-ion,External,Na-ion (undisclosed),Cylindrical 18650,Tan et al. (2025),1.0,2.0,4.0,80,235,249,True,False,0.2983,0.0,NA-ion::external
+NA-ion_270040-4-2-47,NA-ion,External,Na-ion (undisclosed),Cylindrical 18650,Tan et al. (2025),1.0,2.0,4.0,80,196,202,True,False,0.3632,0.0,NA-ion::external
+NA-ion_270040-4-3-46,NA-ion,External,Na-ion (undisclosed),Cylindrical 18650,Tan et al. (2025),1.0,2.0,4.0,80,227,243,True,False,0.3049,0.0,NA-ion::external
+NA-ion_270040-4-6-43,NA-ion,External,Na-ion (undisclosed),Cylindrical 18650,Tan et al. (2025),1.0,2.0,4.0,80,142,194,True,False,0.3794,0.0,NA-ion::external
+NA-ion_270040-5-1-39,NA-ion,External,Na-ion (undisclosed),Cylindrical 18650,Tan et al. (2025),1.0,2.0,4.0,80,128,225,True,False,0.3329,0.0,NA-ion::external
+NA-ion_270040-5-2-38,NA-ion,External,Na-ion (undisclosed),Cylindrical 18650,Tan et al. (2025),1.0,2.0,4.0,80,120,226,True,False,0.3354,0.0,NA-ion::external
+NA-ion_270040-5-3-37,NA-ion,External,Na-ion (undisclosed),Cylindrical 18650,Tan et al. (2025),1.0,2.0,4.0,80,255,211,False,False,0.3464,0.0,NA-ion::external
+NA-ion_270040-5-5-35,NA-ion,External,Na-ion (undisclosed),Cylindrical 18650,Tan et al. (2025),1.0,2.0,4.0,80,180,244,True,False,0.3064,0.0,NA-ion::external
+NA-ion_270040-5-6-34,NA-ion,External,Na-ion (undisclosed),Cylindrical 18650,Tan et al. (2025),1.0,2.0,4.0,80,131,223,True,False,0.3378,0.0,NA-ion::external
+NA-ion_270040-5-7-33,NA-ion,External,Na-ion (undisclosed),Cylindrical 18650,Tan et al. (2025),1.0,2.0,4.0,80,177,212,True,False,0.3483,0.0,NA-ion::external
+NA-ion_270040-5-8-32,NA-ion,External,Na-ion (undisclosed),Cylindrical 18650,Tan et al. (2025),1.0,2.0,4.0,80,102,200,True,False,0.371,0.0,NA-ion::external
+NA-ion_270040-6-2-30,NA-ion,External,Na-ion (undisclosed),Cylindrical 18650,Tan et al. (2025),1.0,2.0,4.0,80,154,171,True,False,0.4233,0.0,NA-ion::external
+NA-ion_270040-6-6-26,NA-ion,External,Na-ion (undisclosed),Cylindrical 18650,Tan et al. (2025),1.0,2.0,4.0,80,232,241,True,False,0.3071,0.0,NA-ion::external
+NA-ion_270040-6-8-24,NA-ion,External,Na-ion (undisclosed),Cylindrical 18650,Tan et al. (2025),1.0,2.0,4.0,80,269,235,False,False,0.3117,0.0,NA-ion::external
+NA-ion_270040-7-1-23,NA-ion,External,Na-ion (undisclosed),Cylindrical 18650,Tan et al. (2025),1.0,2.0,4.0,80,182,248,True,False,0.3029,0.0,NA-ion::external
+NA-ion_270040-8-5-16,NA-ion,External,Na-ion (undisclosed),Cylindrical 18650,Tan et al. (2025),1.0,2.0,4.0,80,148,128,False,False,0.5604,0.0,NA-ion::external
+NA-ion_4000-30_20250115110206_DefaultGroup_45_1,NA-ion,External,Na-ion (undisclosed),Cylindrical 18650,Tan et al. (2025),1.0,2.0,4.0,80,119,119,True,False,0.4469,0.0,NA-ion::external
+NA-ion_4500-30_20250114232539_DefaultGroup_45_8,NA-ion,External,Na-ion (undisclosed),Cylindrical 18650,Tan et al. (2025),1.0,2.0,4.0,80,164,164,True,False,0.395,0.0,NA-ion::external
+NA-ion_5000-25_20250115110326_DefaultGroup_38_1,NA-ion,External,Na-ion (undisclosed),Cylindrical 18650,Tan et al. (2025),1.0,2.0,4.0,80,135,135,True,False,0.3919,0.0,NA-ion::external
+CALB_0_B182,CALB,External,NMC / Graphite,Prismatic (58 Ah),Tan et al. (2025),58.0,2.2,4.35,90,108,100,False,False,2.5356,1.0,CALB::external
+CALB_0_B183,CALB,External,NMC / Graphite,Prismatic (58 Ah),Tan et al. (2025),58.0,2.2,4.35,90,105,100,False,False,2.5336,1.0,CALB::external
+CALB_0_B184,CALB,External,NMC / Graphite,Prismatic (58 Ah),Tan et al. (2025),58.0,2.2,4.35,90,176,100,False,False,2.5228,1.0,CALB::external
+CALB_0_B185,CALB,External,NMC / Graphite,Prismatic (58 Ah),Tan et al. (2025),58.0,2.2,4.35,90,161,100,False,False,2.5179,1.0,CALB::external
+CALB_0_B187,CALB,External,NMC / Graphite,Prismatic (58 Ah),Tan et al. (2025),58.0,2.2,4.35,90,189,100,False,False,2.5082,1.0,CALB::external
+CALB_0_B188,CALB,External,NMC / Graphite,Prismatic (58 Ah),Tan et al. (2025),58.0,2.2,4.35,90,123,208,True,False,2.5232,1.0,CALB::external
+CALB_0_B189,CALB,External,NMC / Graphite,Prismatic (58 Ah),Tan et al. (2025),58.0,2.2,4.35,90,164,100,False,False,2.5067,1.0,CALB::external
+CALB_0_B190,CALB,External,NMC / Graphite,Prismatic (58 Ah),Tan et al. (2025),58.0,2.2,4.35,90,104,100,False,False,2.5442,1.0,CALB::external
+CALB_25_T25-1,CALB,External,NMC / Graphite,Prismatic (58 Ah),Tan et al. (2025),58.0,2.75,4.35,90,792,99,False,False,3.2953,0.99,CALB::external
+CALB_25_T25-2,CALB,External,NMC / Graphite,Prismatic (58 Ah),Tan et al. (2025),58.0,2.75,4.35,90,982,99,False,False,3.2337,0.99,CALB::external
+CALB_35_B173,CALB,External,NMC / Graphite,Prismatic (58 Ah),Tan et al. (2025),58.0,2.75,4.35,90,1233,99,False,False,3.1715,0.99,CALB::external
+CALB_35_B174,CALB,External,NMC / Graphite,Prismatic (58 Ah),Tan et al. (2025),58.0,2.75,4.35,90,1272,99,False,False,3.16,0.99,CALB::external
+CALB_35_B175,CALB,External,NMC / Graphite,Prismatic (58 Ah),Tan et al. (2025),58.0,2.75,4.35,90,1352,99,False,False,3.1617,0.99,CALB::external
+CALB_35_B222,CALB,External,NMC / Graphite,Prismatic (58 Ah),Tan et al. (2025),58.0,2.75,4.35,90,1260,99,False,False,3.1549,0.99,CALB::external
+CALB_35_B223,CALB,External,NMC / Graphite,Prismatic (58 Ah),Tan et al. (2025),58.0,2.75,4.35,90,1267,99,False,False,3.1489,0.99,CALB::external
+CALB_35_B224,CALB,External,NMC / Graphite,Prismatic (58 Ah),Tan et al. (2025),58.0,2.75,4.35,90,1283,99,False,False,3.1686,0.99,CALB::external
+CALB_35_B227,CALB,External,NMC / Graphite,Prismatic (58 Ah),Tan et al. (2025),58.0,2.75,4.35,90,1241,99,False,False,3.1567,0.99,CALB::external
+CALB_35_B228,CALB,External,NMC / Graphite,Prismatic (58 Ah),Tan et al. (2025),58.0,2.75,4.35,90,1243,99,False,False,3.1664,0.99,CALB::external
+CALB_35_B229,CALB,External,NMC / Graphite,Prismatic (58 Ah),Tan et al. (2025),58.0,2.75,4.35,90,1171,99,False,False,3.1783,0.99,CALB::external
+CALB_35_B230,CALB,External,NMC / Graphite,Prismatic (58 Ah),Tan et al. (2025),58.0,2.75,4.35,90,1253,99,False,False,3.1565,0.99,CALB::external
+CALB_35_B247,CALB,External,NMC / Graphite,Prismatic (58 Ah),Tan et al. (2025),58.0,2.75,4.35,90,1411,99,False,False,3.9222,0.99,CALB::external
+CALB_35_B248,CALB,External,NMC / Graphite,Prismatic (58 Ah),Tan et al. (2025),58.0,2.75,4.35,90,1318,99,False,False,3.1614,0.99,CALB::external
+CALB_35_B249,CALB,External,NMC / Graphite,Prismatic (58 Ah),Tan et al. (2025),58.0,2.75,4.35,90,1301,99,False,False,3.1569,0.99,CALB::external
+CALB_35_B250,CALB,External,NMC / Graphite,Prismatic (58 Ah),Tan et al. (2025),58.0,2.75,4.35,90,1260,99,False,False,3.1856,0.99,CALB::external
+CALB_45_B253,CALB,External,NMC / Graphite,Prismatic (58 Ah),Tan et al. (2025),58.0,2.5,4.25,90,981,100,False,False,3.2053,1.0,CALB::external
+CALB_45_B255,CALB,External,NMC / Graphite,Prismatic (58 Ah),Tan et al. (2025),58.0,2.5,4.25,90,993,100,False,False,3.1767,1.0,CALB::external
+CALB_45_B256,CALB,External,NMC / Graphite,Prismatic (58 Ah),Tan et al. (2025),58.0,2.5,4.25,90,987,99,False,False,3.1883,0.99,CALB::external
+XJTU_2C_battery-1,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,389,389,True,False,1.962,0.0,XJTU::external
+XJTU_2C_battery-2,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,405,406,True,False,1.9663,0.0,XJTU::external
+XJTU_2C_battery-3,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,392,392,True,False,1.9608,0.0,XJTU::external
+XJTU_2C_battery-4,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,396,395,False,False,1.9679,0.0,XJTU::external
+XJTU_2C_battery-5,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,401,402,True,False,1.9755,0.0,XJTU::external
+XJTU_2C_battery-6,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,406,407,True,False,1.9641,0.0,XJTU::external
+XJTU_2C_battery-7,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,401,401,True,False,1.9789,0.0,XJTU::external
+XJTU_2C_battery-8,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,418,419,True,False,1.9676,0.0,XJTU::external
+XJTU_3C_battery-1,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,298,298,True,False,1.785,0.0,XJTU::external
+XJTU_3C_battery-10,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,163,163,True,False,1.846,0.0,XJTU::external
+XJTU_3C_battery-11,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,130,130,True,False,1.8369,0.0,XJTU::external
+XJTU_3C_battery-12,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,211,211,True,False,1.806,0.0,XJTU::external
+XJTU_3C_battery-13,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,225,225,True,False,1.814,0.0,XJTU::external
+XJTU_3C_battery-14,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,146,146,True,False,1.8284,0.0,XJTU::external
+XJTU_3C_battery-15,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,167,167,True,False,1.8264,0.0,XJTU::external
+XJTU_3C_battery-2,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,291,291,True,False,1.8334,0.0,XJTU::external
+XJTU_3C_battery-3,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,285,285,True,False,1.7793,0.0,XJTU::external
+XJTU_3C_battery-4,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,321,321,True,False,1.7858,0.0,XJTU::external
+XJTU_3C_battery-5,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,296,296,True,False,1.7954,0.0,XJTU::external
+XJTU_3C_battery-6,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,321,321,True,False,1.8023,0.0,XJTU::external
+XJTU_3C_battery-7,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,318,318,True,False,1.7829,0.0,XJTU::external
+XJTU_3C_battery-8,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,269,269,True,False,1.8135,0.0,XJTU::external
+XJTU_3C_battery-9,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,286,286,True,False,1.7916,0.0,XJTU::external
+XJTU_R2.5_battery-1,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,587,591,True,False,1.4674,0.0,XJTU::external
+XJTU_R2.5_battery-2,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,547,551,True,False,1.4782,0.0,XJTU::external
+XJTU_R2.5_battery-3,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,662,666,True,False,1.4794,0.0,XJTU::external
+XJTU_R2.5_battery-4,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,552,556,True,False,1.4757,0.0,XJTU::external
+XJTU_R2.5_battery-5,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,557,561,True,False,1.4823,0.0,XJTU::external
+XJTU_R2.5_battery-6,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,537,541,True,False,1.4867,0.0,XJTU::external
+XJTU_R2.5_battery-7,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,522,526,True,False,1.4894,0.0,XJTU::external
+XJTU_R2.5_battery-8,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,612,616,True,False,1.4793,0.0,XJTU::external
+XJTU_R3_battery-1,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,793,798,True,False,1.6726,0.0,XJTU::external
+XJTU_R3_battery-2,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,667,672,True,False,1.6905,0.0,XJTU::external
+XJTU_R3_battery-3,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,667,672,True,False,1.7093,0.0,XJTU::external
+XJTU_R3_battery-4,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,721,726,True,False,1.7343,0.0,XJTU::external
+XJTU_R3_battery-5,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,733,738,True,False,1.6854,0.0,XJTU::external
+XJTU_R3_battery-6,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,709,714,True,False,1.6948,0.0,XJTU::external
+XJTU_R3_battery-7,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,595,600,True,False,1.7147,0.0,XJTU::external
+XJTU_R3_battery-8,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,745,750,True,False,1.705,0.0,XJTU::external
+XJTU_RW_battery-1,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,190,197,True,False,1.4142,0.0,XJTU::external
+XJTU_RW_battery-2,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,297,307,True,False,1.3896,0.0,XJTU::external
+XJTU_RW_battery-3,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,330,340,True,False,1.4018,0.0,XJTU::external
+XJTU_RW_battery-4,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,242,252,True,False,1.4118,0.0,XJTU::external
+XJTU_RW_battery-5,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,264,274,True,False,1.3999,0.0,XJTU::external
+XJTU_RW_battery-6,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,209,219,True,False,1.4029,0.0,XJTU::external
+XJTU_RW_battery-7,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,178,186,True,False,1.4166,0.0,XJTU::external
+XJTU_RW_battery-8,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,190,208,True,False,1.4165,0.0,XJTU::external
+XJTU_Sim_satellite_battery-1,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,937,948,True,False,1.9418,0.0,XJTU::external
+XJTU_Sim_satellite_battery-2,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,1220,1225,True,False,1.9295,0.0,XJTU::external
+XJTU_Sim_satellite_battery-3,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,903,907,True,False,1.9484,0.0,XJTU::external
+XJTU_Sim_satellite_battery-4,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,937,942,True,False,1.9464,0.0,XJTU::external
+XJTU_Sim_satellite_battery-5,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,1289,1300,True,False,1.9258,0.0,XJTU::external
+XJTU_Sim_satellite_battery-6,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,1070,1074,True,False,1.9619,0.0,XJTU::external
+XJTU_Sim_satellite_battery-7,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,943,948,True,False,1.9531,0.0,XJTU::external
+XJTU_Sim_satellite_battery-8,XJTU,External,NMC532 / Graphite,Cylindrical 18650,Wang et al. (2024),2.0,2.5,4.2,80,1047,1052,True,False,1.9528,0.0,XJTU::external
+MICH_BLForm10_pouch_NMC_25C_0-100_1-1C_j,MICH,External,NMC111 / Graphite,Pouch (Formation),Weng et al. (2021),2.36,3.0,4.2,80,323,459,True,False,2.5654,0.0,MICH::external
+MICH_BLForm11_pouch_NMC_25C_0-100_1-1C_a,MICH,External,NMC111 / Graphite,Pouch (Formation),Weng et al. (2021),2.36,3.0,4.2,80,314,426,True,False,2.7173,0.0,MICH::external
+MICH_BLForm12_pouch_NMC_25C_0-100_1-1C_b,MICH,External,NMC111 / Graphite,Pouch (Formation),Weng et al. (2021),2.36,3.0,4.2,80,289,433,True,False,2.7016,0.0,MICH::external
+MICH_BLForm13_pouch_NMC_25C_0-100_1-1C_c,MICH,External,NMC111 / Graphite,Pouch (Formation),Weng et al. (2021),2.36,3.0,4.2,80,283,438,True,False,2.6842,0.0,MICH::external
+MICH_BLForm14_pouch_NMC_25C_0-100_1-1C_d,MICH,External,NMC111 / Graphite,Pouch (Formation),Weng et al. (2021),2.36,3.0,4.2,80,325,477,True,False,2.7006,0.0,MICH::external
+MICH_BLForm15_pouch_NMC_25C_0-100_1-1C_e,MICH,External,NMC111 / Graphite,Pouch (Formation),Weng et al. (2021),2.36,3.0,4.2,80,294,442,True,False,2.6847,0.0,MICH::external
+MICH_BLForm16_pouch_NMC_25C_0-100_1-1C_f,MICH,External,NMC111 / Graphite,Pouch (Formation),Weng et al. (2021),2.36,3.0,4.2,80,304,442,True,False,2.6749,0.0,MICH::external
+MICH_BLForm17_pouch_NMC_25C_0-100_1-1C_g,MICH,External,NMC111 / Graphite,Pouch (Formation),Weng et al. (2021),2.36,3.0,4.2,80,267,442,True,False,2.6624,0.0,MICH::external
+MICH_BLForm18_pouch_NMC_25C_0-100_1-1C_h,MICH,External,NMC111 / Graphite,Pouch (Formation),Weng et al. (2021),2.36,3.0,4.2,80,273,439,True,False,2.7117,0.0,MICH::external
+MICH_BLForm19_pouch_NMC_25C_0-100_1-1C_i,MICH,External,NMC111 / Graphite,Pouch (Formation),Weng et al. (2021),2.36,3.0,4.2,80,293,442,True,False,2.6727,0.0,MICH::external
+MICH_BLForm1_pouch_NMC_45C_0-100_1-1C_a,MICH,External,NMC111 / Graphite,Pouch (Formation),Weng et al. (2021),2.36,3.0,4.2,80,313,492,True,False,2.5546,0.0,MICH::external
+MICH_BLForm20_pouch_NMC_25C_0-100_1-1C_j,MICH,External,NMC111 / Graphite,Pouch (Formation),Weng et al. (2021),2.36,3.0,4.2,80,272,442,True,False,2.7124,0.0,MICH::external
+MICH_BLForm2_pouch_NMC_45C_0-100_1-1C_b,MICH,External,NMC111 / Graphite,Pouch (Formation),Weng et al. (2021),2.36,3.0,4.2,80,299,464,True,False,2.5665,0.0,MICH::external
+MICH_BLForm3_pouch_NMC_45C_0-100_1-1C_c,MICH,External,NMC111 / Graphite,Pouch (Formation),Weng et al. (2021),2.36,3.0,4.2,80,373,513,True,False,2.5746,0.0,MICH::external
+MICH_BLForm4_pouch_NMC_45C_0-100_1-1C_d,MICH,External,NMC111 / Graphite,Pouch (Formation),Weng et al. (2021),2.36,3.0,4.2,80,298,492,True,False,2.5373,0.0,MICH::external
+MICH_BLForm5_pouch_NMC_45C_0-100_1-1C_e,MICH,External,NMC111 / Graphite,Pouch (Formation),Weng et al. (2021),2.36,3.0,4.2,80,319,492,True,False,2.5888,0.0,MICH::external
+MICH_BLForm6_pouch_NMC_45C_0-100_1-1C_f,MICH,External,NMC111 / Graphite,Pouch (Formation),Weng et al. (2021),2.36,3.0,4.2,80,345,454,True,False,2.5443,0.0,MICH::external
+MICH_BLForm7_pouch_NMC_45C_0-100_1-1C_g,MICH,External,NMC111 / Graphite,Pouch (Formation),Weng et al. (2021),2.36,3.0,4.2,80,321,457,True,False,2.5786,0.0,MICH::external
+MICH_BLForm8_pouch_NMC_45C_0-100_1-1C_h,MICH,External,NMC111 / Graphite,Pouch (Formation),Weng et al. (2021),2.36,3.0,4.2,80,325,492,True,False,2.5688,0.0,MICH::external
+MICH_BLForm9_pouch_NMC_45C_0-100_1-1C_i,MICH,External,NMC111 / Graphite,Pouch (Formation),Weng et al. (2021),2.36,3.0,4.2,80,191,574,True,False,2.5437,0.0,MICH::external
+MICH_MCForm21_pouch_NMC_25C_0-100_1-1C_a,MICH,External,NMC111 / Graphite,Pouch (Formation),Weng et al. (2021),2.36,3.0,4.2,80,362,477,True,False,2.6866,0.0,MICH::external
+MICH_MCForm22_pouch_NMC_25C_0-100_1-1C_b,MICH,External,NMC111 / Graphite,Pouch (Formation),Weng et al. (2021),2.36,3.0,4.2,80,302,491,True,False,2.7151,0.0,MICH::external
+MICH_MCForm23_pouch_NMC_25C_0-100_1-1C_c,MICH,External,NMC111 / Graphite,Pouch (Formation),Weng et al. (2021),2.36,3.0,4.2,80,390,540,True,False,2.7447,0.0,MICH::external
+MICH_MCForm24_pouch_NMC_25C_0-100_1-1C_d,MICH,External,NMC111 / Graphite,Pouch (Formation),Weng et al. (2021),2.36,3.0,4.2,80,329,477,True,False,2.7107,0.0,MICH::external
+MICH_MCForm25_pouch_NMC_25C_0-100_1-1C_e,MICH,External,NMC111 / Graphite,Pouch (Formation),Weng et al. (2021),2.36,3.0,4.2,80,407,589,True,False,2.7098,0.0,MICH::external
+MICH_MCForm26_pouch_NMC_25C_0-100_1-1C_f,MICH,External,NMC111 / Graphite,Pouch (Formation),Weng et al. (2021),2.36,3.0,4.2,80,413,589,True,False,2.7431,0.0,MICH::external
+MICH_MCForm27_pouch_NMC_25C_0-100_1-1C_g,MICH,External,NMC111 / Graphite,Pouch (Formation),Weng et al. (2021),2.36,3.0,4.2,80,376,540,True,False,2.7547,0.0,MICH::external
+MICH_MCForm28_pouch_NMC_25C_0-100_1-1C_h,MICH,External,NMC111 / Graphite,Pouch (Formation),Weng et al. (2021),2.36,3.0,4.2,80,380,589,True,False,2.7055,0.0,MICH::external
+MICH_MCForm29_pouch_NMC_25C_0-100_1-1C_i,MICH,External,NMC111 / Graphite,Pouch (Formation),Weng et al. (2021),2.36,3.0,4.2,80,355,553,True,False,2.7111,0.0,MICH::external
+MICH_MCForm30_pouch_NMC_25C_0-100_1-1C_j,MICH,External,NMC111 / Graphite,Pouch (Formation),Weng et al. (2021),2.36,3.0,4.2,80,375,540,True,False,2.7394,0.0,MICH::external
+MICH_MCForm31_pouch_NMC_45C_0-100_1-1C_a,MICH,External,NMC111 / Graphite,Pouch (Formation),Weng et al. (2021),2.36,3.0,4.2,80,365,512,True,False,2.5731,0.0,MICH::external
+MICH_MCForm32_pouch_NMC_45C_0-100_1-1C_b,MICH,External,NMC111 / Graphite,Pouch (Formation),Weng et al. (2021),2.36,3.0,4.2,80,379,492,True,False,2.5952,0.0,MICH::external
+MICH_MCForm33_pouch_NMC_45C_0-100_1-1C_c,MICH,External,NMC111 / Graphite,Pouch (Formation),Weng et al. (2021),2.36,3.0,4.2,80,387,502,True,False,2.5801,0.0,MICH::external
+MICH_MCForm34_pouch_NMC_45C_0-100_1-1C_d,MICH,External,NMC111 / Graphite,Pouch (Formation),Weng et al. (2021),2.36,3.0,4.2,80,457,581,True,False,2.5948,0.0,MICH::external
+MICH_MCForm35_pouch_NMC_45C_0-100_1-1C_e,MICH,External,NMC111 / Graphite,Pouch (Formation),Weng et al. (2021),2.36,3.0,4.2,80,351,446,True,False,2.5898,0.0,MICH::external
+MICH_MCForm36_pouch_NMC_45C_0-100_1-1C_f,MICH,External,NMC111 / Graphite,Pouch (Formation),Weng et al. (2021),2.36,3.0,4.2,80,379,541,True,False,2.5834,0.0,MICH::external
+MICH_MCForm37_pouch_NMC_45C_0-100_1-1C_g,MICH,External,NMC111 / Graphite,Pouch (Formation),Weng et al. (2021),2.36,3.0,4.2,80,404,541,True,False,2.5812,0.0,MICH::external
+MICH_MCForm38_pouch_NMC_45C_0-100_1-1C_h,MICH,External,NMC111 / Graphite,Pouch (Formation),Weng et al. (2021),2.36,3.0,4.2,80,363,502,True,False,2.5986,0.0,MICH::external
+MICH_MCForm39_pouch_NMC_45C_0-100_1-1C_i,MICH,External,NMC111 / Graphite,Pouch (Formation),Weng et al. (2021),2.36,3.0,4.2,80,395,541,True,False,2.5891,0.0,MICH::external
+MICH_MCForm40_pouch_NMC_45C_0-100_1-1C_j,MICH,External,NMC111 / Graphite,Pouch (Formation),Weng et al. (2021),2.36,3.0,4.2,80,392,540,True,False,2.6104,0.0,MICH::external
+CALCE_CS2_33,CALCE,External,LCO / Graphite,Prismatic,He et al. (2011),1.1,2.7,4.2,80,473,660,True,False,4.2055,0.0,CALCE::external
+CALCE_CS2_34,CALCE,External,LCO / Graphite,Prismatic,He et al. (2011),1.1,2.7,4.2,80,448,632,True,False,4.1611,0.0,CALCE::external
+CALCE_CS2_35,CALCE,External,LCO / Graphite,Prismatic,He et al. (2011),1.1,2.7,4.2,80,518,780,True,False,3.0673,0.0,CALCE::external
+CALCE_CS2_36,CALCE,External,LCO / Graphite,Prismatic,He et al. (2011),1.1,2.7,4.2,80,487,832,True,False,3.1593,0.0,CALCE::external
+CALCE_CS2_37,CALCE,External,LCO / Graphite,Prismatic,He et al. (2011),1.1,2.7,4.2,80,538,905,True,False,3.0707,0.0,CALCE::external
+CALCE_CS2_38,CALCE,External,LCO / Graphite,Prismatic,He et al. (2011),1.1,2.7,4.2,80,568,903,True,False,3.0354,0.0,CALCE::external
+CALCE_CX2_16,CALCE,External,LCO / Graphite,Prismatic,He et al. (2011),1.35,2.7,4.2,80,828,1279,True,False,4.2999,0.0,CALCE::external
+CALCE_CX2_33,CALCE,External,LCO / Graphite,Prismatic,He et al. (2011),1.35,2.7,4.2,80,534,1271,True,False,3.9259,0.0,CALCE::external
+CALCE_CX2_34,CALCE,External,LCO / Graphite,Prismatic,He et al. (2011),1.35,2.7,4.2,80,534,1363,True,False,3.0156,0.0,CALCE::external
+CALCE_CX2_35,CALCE,External,LCO / Graphite,Prismatic,He et al. (2011),1.35,2.7,4.2,80,739,1454,True,False,4.0671,0.0,CALCE::external
+CALCE_CX2_36,CALCE,External,LCO / Graphite,Prismatic,He et al. (2011),1.35,2.7,4.2,80,519,1568,True,False,3.0466,0.0,CALCE::external
+CALCE_CX2_37,CALCE,External,LCO / Graphite,Prismatic,He et al. (2011),1.35,2.7,4.2,80,579,1072,True,False,3.0102,0.0,CALCE::external
+CALCE_CX2_38,CALCE,External,LCO / Graphite,Prismatic,He et al. (2011),1.35,2.7,4.2,80,590,1579,True,False,3.0749,0.0,CALCE::external
+HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_a,HNEI,External,LCO+NMC / Graphite,Cylindrical 18650,Devie et al. (2018),2.8,3.0,4.3,80,263,1086,True,False,3.1238,0.0,HNEI::external
+HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_b,HNEI,External,LCO+NMC / Graphite,Cylindrical 18650,Devie et al. (2018),2.8,3.0,4.3,80,218,1080,True,False,3.1684,0.0,HNEI::external
+HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_c,HNEI,External,LCO+NMC / Graphite,Cylindrical 18650,Devie et al. (2018),2.8,3.0,4.3,80,255,1081,True,False,3.1272,0.0,HNEI::external
+HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_d,HNEI,External,LCO+NMC / Graphite,Cylindrical 18650,Devie et al. (2018),2.8,3.0,4.3,80,257,1081,True,False,3.1382,0.0,HNEI::external
+HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_e,HNEI,External,LCO+NMC / Graphite,Cylindrical 18650,Devie et al. (2018),2.8,3.0,4.3,80,259,1107,True,False,3.1451,0.0,HNEI::external
+HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_f,HNEI,External,LCO+NMC / Graphite,Cylindrical 18650,Devie et al. (2018),2.8,3.0,4.3,80,239,1075,True,False,3.2055,0.0,HNEI::external
+HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_g,HNEI,External,LCO+NMC / Graphite,Cylindrical 18650,Devie et al. (2018),2.8,3.0,4.3,80,247,1082,True,False,3.1928,0.0,HNEI::external
+HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_j,HNEI,External,LCO+NMC / Graphite,Cylindrical 18650,Devie et al. (2018),2.8,3.0,4.3,80,262,1076,True,False,3.1466,0.0,HNEI::external
+HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_l,HNEI,External,LCO+NMC / Graphite,Cylindrical 18650,Devie et al. (2018),2.8,3.0,4.3,80,228,1081,True,False,3.161,0.0,HNEI::external
+HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_n,HNEI,External,LCO+NMC / Graphite,Cylindrical 18650,Devie et al. (2018),2.8,3.0,4.3,80,246,1082,True,False,3.1576,0.0,HNEI::external
+HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_o,HNEI,External,LCO+NMC / Graphite,Cylindrical 18650,Devie et al. (2018),2.8,3.0,4.3,80,266,1082,True,False,3.2206,0.0,HNEI::external
+HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_p,HNEI,External,LCO+NMC / Graphite,Cylindrical 18650,Devie et al. (2018),2.8,3.0,4.3,80,263,1080,True,False,3.1976,0.0,HNEI::external
+HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_s,HNEI,External,LCO+NMC / Graphite,Cylindrical 18650,Devie et al. (2018),2.8,3.0,4.3,80,231,1088,True,False,3.1732,0.0,HNEI::external
+HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_t,HNEI,External,LCO+NMC / Graphite,Cylindrical 18650,Devie et al. (2018),2.8,3.0,4.3,80,234,1083,True,False,3.1296,0.0,HNEI::external

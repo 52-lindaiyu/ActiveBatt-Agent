@@ -1,0 +1,147 @@
+{
+  "source": "Study benchmark, llm_meta_ablation.per_lab_recommendations",
+  "source_sha256": "01247dc1fffddf23f3582d1dd074c23f1b2ae9abc54e6ae5ef4c413bc265324d",
+  "device": "Tesla T4",
+  "device_peak_mib": 5580.88,
+  "measurement": "Sampled whole-device usage in the archived run. Other GPU allocations may be included.",
+  "per_lab_recommendations": {
+    "NA-ion": {
+      "mode": "local_4bit_llm",
+      "model_id": "Qwen/Qwen2.5-7B-Instruct",
+      "fingerprint": {
+        "n_cells": 34,
+        "median_cum_fade_cp10": 0.00228,
+        "iqr_cum_fade_cp10": 0.0047,
+        "median_rebound_cp10": 0.00272,
+        "frac_high_rebound_gt1pp": 0.0,
+        "median_noise_ratio": 1.9846,
+        "median_curve_drift_l2": 0.00214,
+        "temp_sensor_valid_rate": 0.0
+      },
+      "raw_reply": "{\"threshold\": 0.32, \"reason\": \"High median noise ratio suggests early rebound/noise is likely to be high, indicating the need for a smaller threshold to test longer.\"}",
+      "raw_threshold": 0.32,
+      "snapped_threshold": 0.32,
+      "llm_load_telemetry": {
+        "sys_ram_pct": 6.5,
+        "proc_rss_mb": 2031.5,
+        "gpu_vram_pct": 37.42,
+        "gpu_used_mb": 5580.88
+      }
+    },
+    "CALB": {
+      "mode": "local_4bit_llm",
+      "model_id": "Qwen/Qwen2.5-7B-Instruct",
+      "fingerprint": {
+        "n_cells": 27,
+        "median_cum_fade_cp10": 0.00077,
+        "iqr_cum_fade_cp10": 0.03724,
+        "median_rebound_cp10": 0.00049,
+        "frac_high_rebound_gt1pp": 0.0741,
+        "median_noise_ratio": 1.7871,
+        "median_curve_drift_l2": 0.00101,
+        "temp_sensor_valid_rate": 0.7037
+      },
+      "raw_reply": "{\"threshold\": 0.32, \"reason\": \"High noise ratio and moderate rebound suggest early noise is relatively high, indicating a need for a smaller threshold to test longer.\"}",
+      "raw_threshold": 0.32,
+      "snapped_threshold": 0.32,
+      "llm_load_telemetry": {
+        "sys_ram_pct": 6.5,
+        "proc_rss_mb": 2031.5,
+        "gpu_vram_pct": 37.42,
+        "gpu_used_mb": 5580.88
+      }
+    },
+    "XJTU": {
+      "mode": "local_4bit_llm",
+      "model_id": "Qwen/Qwen2.5-7B-Instruct",
+      "fingerprint": {
+        "n_cells": 55,
+        "median_cum_fade_cp10": -0.02096,
+        "iqr_cum_fade_cp10": 0.02194,
+        "median_rebound_cp10": 0.04927,
+        "frac_high_rebound_gt1pp": 0.9818,
+        "median_noise_ratio": 5.7511,
+        "median_curve_drift_l2": 0.0278,
+        "temp_sensor_valid_rate": 0.0
+      },
+      "raw_reply": "{\"threshold\": 0.32, \"reason\": \"High rebound and noise suggest a larger threshold for earlier stopping\"}",
+      "raw_threshold": 0.32,
+      "snapped_threshold": 0.32,
+      "llm_load_telemetry": {
+        "sys_ram_pct": 6.5,
+        "proc_rss_mb": 2031.5,
+        "gpu_vram_pct": 37.42,
+        "gpu_used_mb": 5580.88
+      }
+    },
+    "MICH": {
+      "mode": "local_4bit_llm",
+      "model_id": "Qwen/Qwen2.5-7B-Instruct",
+      "fingerprint": {
+        "n_cells": 40,
+        "median_cum_fade_cp10": 0.00137,
+        "iqr_cum_fade_cp10": 0.00536,
+        "median_rebound_cp10": 0.00272,
+        "frac_high_rebound_gt1pp": 0.0,
+        "median_noise_ratio": 1.666,
+        "median_curve_drift_l2": 0.00645,
+        "temp_sensor_valid_rate": 0.0
+      },
+      "raw_reply": "{\"threshold\": 0.45, \"reason\": \"The median rebound cp10 is relatively high and the noise ratio is also high, indicating potential early rebound/noise.\"}",
+      "raw_threshold": 0.45,
+      "snapped_threshold": 0.45,
+      "llm_load_telemetry": {
+        "sys_ram_pct": 6.5,
+        "proc_rss_mb": 2031.5,
+        "gpu_vram_pct": 37.42,
+        "gpu_used_mb": 5580.88
+      }
+    },
+    "CALCE": {
+      "mode": "local_4bit_llm",
+      "model_id": "Qwen/Qwen2.5-7B-Instruct",
+      "fingerprint": {
+        "n_cells": 13,
+        "median_cum_fade_cp10": 0.00605,
+        "iqr_cum_fade_cp10": 0.01031,
+        "median_rebound_cp10": 0.00419,
+        "frac_high_rebound_gt1pp": 0.0,
+        "median_noise_ratio": 2.4305,
+        "median_curve_drift_l2": 0.00909,
+        "temp_sensor_valid_rate": 0.0
+      },
+      "raw_reply": "{\"threshold\": 0.32, \"reason\": \"High noise ratio and flat fade signal\"}",
+      "raw_threshold": 0.32,
+      "snapped_threshold": 0.32,
+      "llm_load_telemetry": {
+        "sys_ram_pct": 6.5,
+        "proc_rss_mb": 2031.5,
+        "gpu_vram_pct": 37.42,
+        "gpu_used_mb": 5580.88
+      }
+    },
+    "HNEI": {
+      "mode": "local_4bit_llm",
+      "model_id": "Qwen/Qwen2.5-7B-Instruct",
+      "fingerprint": {
+        "n_cells": 14,
+        "median_cum_fade_cp10": 0.01,
+        "iqr_cum_fade_cp10": 0.00248,
+        "median_rebound_cp10": 0.0,
+        "frac_high_rebound_gt1pp": 0.0,
+        "median_noise_ratio": 0.6444,
+        "median_curve_drift_l2": 0.00309,
+        "temp_sensor_valid_rate": 0.0
+      },
+      "raw_reply": "{\"threshold\": 0.45, \"reason\": \"High noise ratio and no clear early capacity fade signal suggest early rebound/noise is high, indicating an earlier stop with a larger threshold.\"}",
+      "raw_threshold": 0.45,
+      "snapped_threshold": 0.45,
+      "llm_load_telemetry": {
+        "sys_ram_pct": 6.5,
+        "proc_rss_mb": 2031.5,
+        "gpu_vram_pct": 37.42,
+        "gpu_used_mb": 5580.88
+      }
+    }
+  }
+}
